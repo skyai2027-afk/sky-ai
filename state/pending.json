@@ -1,30 +1,31 @@
 {
- "stamp": "2026-11-28_1045",
- "created_ts": 1795855715,
+ "stamp": "2026-11-28_1939",
+ "created_ts": 1795887872,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-11-28_1045_gen.jpg",
+   "image": "state/pending/2026-11-28_1939_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Sky sitting on a bench tying her sneakers at a neighborhood outdoor basketball court in Tel Aviv on a sunny Saturday morning",
-    "outfit": "Oversized heather-grey hoodie over a dark sports top, loose black athletic track pants, backward black baseball cap, and retro white sneakers",
-    "image_scene_prompt": "An eye-level natural shot at a sunny outdoor neighborhood basketball court in Tel Aviv on a cool late-November morning. Sky is sitting on a wooden court bench, leaning forward to lace up her white retro sneakers while a basketball rests on the ground next to her foot. Golden morning sunlight creates soft shadows on the worn concrete floor, with blurry apartment balconies and urban greenery in the background. Candid film photo look with subtle grain and natural colors.",
-    "caption_en": "Saturday morning hoops. My jump shot is a work in progress, but my post-game coffee strategy is flawless. 🏀",
-    "caption_he": "כדורסל של שבת בבוקר. הג'אמפ שוט שלי עדיין בבנייה, אבל התכנון לקפה של אחרי האימון מושלם. 🏀",
+    "pillar": "fitness",
+    "scene": "Sky catching her breath after an autumn sunset run at Charles Clore Park by the sea in Tel Aviv",
+    "outfit": "An oversized black zip-up sports hoodie left unzipped over a ribbed grey sports top, high-waisted black training shorts over thermal athletic tights, crisp white running sneakers, small silver hoops, and her delicate gold necklace.",
+    "image_scene_prompt": "A candid shot of Sky standing near the grassy slope of Charles Clore Park in Tel Aviv during late afternoon dusk, with the Mediterranean ocean and sunset sky in the background. She is leaning slightly forward with her hands on her hips, looking relaxed and laughing softly after a run. The lighting is cool twilight mixed with warm horizon hues, captured with natural grain like an iPhone photo taken by a friend.",
+    "caption_en": "November evening runs hit different when the wind off the sea does half the work. Still stopping for a smoothie after.",
+    "caption_he": "ריצת ערב של נובמבר זה דיבור אחר כשרוח הים עושה חצי מהעבודה. עדיין עצרתי לשייק בסוף, ברור.",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#streetball",
-     "#saturdayvibes",
      "#telaviv",
-     "#תלאביב"
+     "#תלאביב",
+     "#fitness",
+     "#running",
+     "#tlv"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An eye-level natural shot at a sunny outdoor neighborhood basketball court in Tel Aviv on a cool late-November morning. Sky is sitting on a wooden court bench, leaning forward to lace up her white retro sneakers while a basketball rests on the ground next to her foot. Golden morning sunlight creates soft shadows on the worn concrete floor, with blurry apartment balconies and urban greenery in the background. Candid film photo look with subtle grain and natural colors. Outfit: Oversized heather-grey hoodie over a dark sports top, loose black athletic track pants, backward black baseball cap, and retro white sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid shot of Sky standing near the grassy slope of Charles Clore Park in Tel Aviv during late afternoon dusk, with the Mediterranean ocean and sunset sky in the background. She is leaning slightly forward with her hands on her hips, looking relaxed and laughing softly after a run. The lighting is cool twilight mixed with warm horizon hues, captured with natural grain like an iPhone photo taken by a friend. Outfit: An oversized black zip-up sports hoodie left unzipped over a ribbed grey sports top, high-waisted black training shorts over thermal athletic tights, crisp white running sneakers, small silver hoops, and her delicate gold necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Saturday morning hoops. My jump shot is a work in progress, but my post-game coffee strategy is flawless. 🏀\n\nכדורסל של שבת בבוקר. הג'אמפ שוט שלי עדיין בבנייה, אבל התכנון לקפה של אחרי האימון מושלם. 🏀\n\n#AIgenerated #virtualinfluencer #streetball #saturdayvibes #telaviv #תלאביב",
-   "qc_ok": false,
-   "qc_note": "⚠️ לא עברה את בדיקת האיכות במלואה: Visible brand logo on footwear, Medium shot slightly reduces fine facial details",
+   "caption": "November evening runs hit different when the wind off the sea does half the work. Still stopping for a smoothie after.\n\nריצת ערב של נובמבר זה דיבור אחר כשרוח הים עושה חצי מהעבודה. עדיין עצרתי לשייק בסוף, ברור.\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #fitness #running #tlv",
+   "qc_ok": true,
+   "qc_note": "",
    "story_note": null
   }
  ],

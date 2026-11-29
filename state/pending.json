@@ -1,28 +1,28 @@
 {
- "stamp": "2026-11-29_1045",
- "created_ts": 1795942138,
+ "stamp": "2026-11-29_1940",
+ "created_ts": 1795974280,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-11-29_1045_gen.jpg",
+   "image": "state/pending/2026-11-29_1940_gen.jpg",
    "post": {
     "pillar": "sports",
-    "scene": "Sky leaning against a basketball hoop pole on a neighborhood outdoor court in Tel Aviv",
-    "outfit": "Oversized light grey vintage hoodie, dark athletic shorts, white retro sneakers, thin gold chain necklace visible",
-    "image_scene_prompt": "Outdoor urban concrete basketball court in Tel Aviv with a chain-link fence and subtle palm tree silhouettes in the background. A young woman leans casually against the basketball hoop pole, holding a basketball resting against her hip in a relaxed pose. She wears an oversized light grey vintage hoodie over dark athletic shorts and clean white retro sneakers. Warm autumn morning sunlight creating soft shadows, shot from a natural eye-level perspective with realistic phone photo texture.",
-    "caption_en": "My three-pointer is about as reliable as Tel Aviv weather in November. At least the court was empty. 🏀",
-    "caption_he": "הקליעה שלי משלוש אמינה בערך כמו המזג אוויר בתל אביב בנובמבר. אבל לפחות המגרש היה ריק. 🏀",
+    "scene": "shooting hoops at an outdoor basketball court near the Tel Aviv beach at sunset",
+    "outfit": "an oversized grey hoodie, wide-cut athletic shorts, and worn-out white sneakers",
+    "image_scene_prompt": "A young woman shooting a basketball at an outdoor concrete court near the Tel Aviv beach during a warm late-November sunset. She is wearing an oversized grey hoodie and wide athletic shorts, holding a basketball mid-motion as she aims for the hoop. The background shows a soft orange and pink sky over the Mediterranean sea, with warm golden hour lighting casting long shadows on the court. Shot on a mobile phone with a slightly grainy, realistic candid aesthetic.",
+    "caption_en": "Practicing my jump shot. Mostly just chasing the ball down the street. 🏀",
+    "caption_he": "מתאמנת על זריקות לסל. בעיקר רודפת אחרי הכדור ברחוב. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
      "#basketball",
-     "#tomboy style",
+     "#hoops",
      "#telaviv",
      "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Outdoor urban concrete basketball court in Tel Aviv with a chain-link fence and subtle palm tree silhouettes in the background. A young woman leans casually against the basketball hoop pole, holding a basketball resting against her hip in a relaxed pose. She wears an oversized light grey vintage hoodie over dark athletic shorts and clean white retro sneakers. Warm autumn morning sunlight creating soft shadows, shot from a natural eye-level perspective with realistic phone photo texture. Outfit: Oversized light grey vintage hoodie, dark athletic shorts, white retro sneakers, thin gold chain necklace visible. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A young woman shooting a basketball at an outdoor concrete court near the Tel Aviv beach during a warm late-November sunset. She is wearing an oversized grey hoodie and wide athletic shorts, holding a basketball mid-motion as she aims for the hoop. The background shows a soft orange and pink sky over the Mediterranean sea, with warm golden hour lighting casting long shadows on the court. Shot on a mobile phone with a slightly grainy, realistic candid aesthetic. Outfit: an oversized grey hoodie, wide-cut athletic shorts, and worn-out white sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "My three-pointer is about as reliable as Tel Aviv weather in November. At least the court was empty. 🏀\n\nהקליעה שלי משלוש אמינה בערך כמו המזג אוויר בתל אביב בנובמבר. אבל לפחות המגרש היה ריק. 🏀\n\n#AIgenerated #virtualinfluencer #basketball #tomboy style #telaviv #תלאביב",
+   "caption": "Practicing my jump shot. Mostly just chasing the ball down the street. 🏀\n\nמתאמנת על זריקות לסל. בעיקר רודפת אחרי הכדור ברחוב. 🏀\n\n#AIgenerated #virtualinfluencer #basketball #hoops #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

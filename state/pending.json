@@ -1,1 +1,33 @@
-null
+{
+ "stamp": "2026-11-30_1126",
+ "created_ts": 1796030901,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-11-30_1126_gen.jpg",
+   "post": {
+    "pillar": "fitness",
+    "scene": "Sky pausing during a morning jog along the Tel Aviv promenade on a cool late November day",
+    "outfit": "Light grey oversized zip-up hoodie worn slightly open over a black sports top, charcoal grey running tights, white running sneakers",
+    "image_scene_prompt": "A natural candid shot on the Tel Aviv seaside promenade during a crisp morning in late November. Sky is leaning one arm against a wooden boardwalk railing to stretch, looking off towards the sea in a casual, relaxed pose. She wears an oversized light grey zip-up hoodie over a dark sports crop top, dark charcoal athletic leggings, and white running sneakers. Soft morning light reflects off the calm Mediterranean sea, with subtle warm tones and a real-life smartphone camera aesthetic.",
+    "caption_en": "Running in late November is great until the seaside wind reminds you why hoodies were invented. 🏃‍♀️",
+    "caption_he": "ריצה במזג אוויר של סוף נובמבר זה רעיון מעולה, עד שהרוח מהים מגיעה ומזכירה למה המציאו קפוצ'ונים. 🏃‍♀️",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#telaviv",
+     "#תלאביב",
+     "#fitness",
+     "#running",
+     "#tayelet"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A natural candid shot on the Tel Aviv seaside promenade during a crisp morning in late November. Sky is leaning one arm against a wooden boardwalk railing to stretch, looking off towards the sea in a casual, relaxed pose. She wears an oversized light grey zip-up hoodie over a dark sports crop top, dark charcoal athletic leggings, and white running sneakers. Soft morning light reflects off the calm Mediterranean sea, with subtle warm tones and a real-life smartphone camera aesthetic. Outfit: Light grey oversized zip-up hoodie worn slightly open over a black sports top, charcoal grey running tights, white running sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Running in late November is great until the seaside wind reminds you why hoodies were invented. 🏃‍♀️\n\nריצה במזג אוויר של סוף נובמבר זה רעיון מעולה, עד שהרוח מהים מגיעה ומזכירה למה המציאו קפוצ'ונים. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #fitness #running #tayelet",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

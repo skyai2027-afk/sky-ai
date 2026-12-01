@@ -1,17 +1,17 @@
 {
- "stamp": "2026-12-01_1233",
- "created_ts": 1796121255,
+ "stamp": "2026-12-01_2051",
+ "created_ts": 1796151098,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-01_1233_gen.jpg",
+   "image": "state/pending/2026-12-01_2051_gen.jpg",
    "post": {
     "pillar": "fitness",
-    "scene": "outdoor morning run along the Tel Aviv promenade",
-    "outfit": "grey sports bra with an unzipped black lightweight hoodie, matching running shorts, white running sneakers, hair tied in a loose low ponytail",
-    "image_scene_prompt": "A young woman running along the Tel Aviv boardwalk with the Mediterranean Sea in the background under soft December morning sunlight. She is wearing an unzipped hoodie and running shorts, holding a small water bottle, looking towards the camera with a natural, light-hearted expression. Medium shot, casual smartphone photography style, warm natural lighting, authentic grain.",
-    "caption_en": "Ran 8km this morning. Mostly to justify the croissant later. 🥐",
-    "caption_he": "רצתי 8 ק\"מ הבוקר. בעיקר כדי להצדיק את הקרואסון אחר כך.",
+    "scene": "Morning run on the Tel Aviv promenade with a smoothie in hand",
+    "outfit": "Grey sports bra, an open oversized zip hoodie, dark running shorts, and white running sneakers",
+    "image_scene_prompt": "A casual eye-level photo of a 24-year-old woman holding a green smoothie cup while walking along the Tel Aviv promenade during a cool December morning. The background shows the Mediterranean Sea with soft morning light reflecting on the water. She is wearing a grey sports bra under an open oversized hoodie and running shorts, looking naturally relaxed after a workout.",
+    "caption_en": "Ran 8km this morning. Mostly to justify the smoothie. 🥤",
+    "caption_he": "רצתי 8 ק\"מ הבוקר. בעיקר כדי להצדיק את הסמודי.",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
@@ -20,9 +20,9 @@
      "#telaviv",
      "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A young woman running along the Tel Aviv boardwalk with the Mediterranean Sea in the background under soft December morning sunlight. She is wearing an unzipped hoodie and running shorts, holding a small water bottle, looking towards the camera with a natural, light-hearted expression. Medium shot, casual smartphone photography style, warm natural lighting, authentic grain. Outfit: grey sports bra with an unzipped black lightweight hoodie, matching running shorts, white running sneakers, hair tied in a loose low ponytail. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A casual eye-level photo of a 24-year-old woman holding a green smoothie cup while walking along the Tel Aviv promenade during a cool December morning. The background shows the Mediterranean Sea with soft morning light reflecting on the water. She is wearing a grey sports bra under an open oversized hoodie and running shorts, looking naturally relaxed after a workout. Outfit: Grey sports bra, an open oversized zip hoodie, dark running shorts, and white running sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Ran 8km this morning. Mostly to justify the croissant later. 🥐\n\nרצתי 8 ק\"מ הבוקר. בעיקר כדי להצדיק את הקרואסון אחר כך.\n\n#AIgenerated #virtualinfluencer #fitness #running #telaviv #תלאביב",
+   "caption": "Ran 8km this morning. Mostly to justify the smoothie. 🥤\n\nרצתי 8 ק\"מ הבוקר. בעיקר כדי להצדיק את הסמודי.\n\n#AIgenerated #virtualinfluencer #fitness #running #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

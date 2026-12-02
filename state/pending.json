@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-02_1226",
+ "created_ts": 1796207316,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-02_1226_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "Shooting hoops at an outdoor basketball court near the Tel Aviv beach on a cool December afternoon.",
+    "outfit": "Oversized vintage gray hoodie over a sports top, olive green track pants, white sneakers, small silver hoop earrings, thin delicate gold chain necklace.",
+    "image_scene_prompt": "Sky is standing on an outdoor concrete basketball court near the Tel Aviv beach on a cool December afternoon. She holds a basketball under one arm while leaning casually against a chain-link fence near the hoop. She is wearing an oversized vintage gray hoodie, dark olive track pants, and clean white retro sneakers. Soft diffused winter daylight fills the scene with the Mediterranean ocean blurred in the background. Medium shot, candid street photo style with subtle 35mm film grain.",
+    "caption_en": "December in Tel Aviv means basketball weather without melting. My jump shot is still a work in progress, but the vibe is right. 🏀",
+    "caption_he": "דצמבר בתל אביב זה מזג האוויר המושלם לכדורסל בחוץ בלי להישרף. הקליעה שלי עדיין בשיפוצים, אבל הסטייל לפחות 10 מתוך 10. 🏀",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#streetbasketball",
+     "#telaviv",
+     "#tomboystyle",
+     "#תלאביב"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is standing on an outdoor concrete basketball court near the Tel Aviv beach on a cool December afternoon. She holds a basketball under one arm while leaning casually against a chain-link fence near the hoop. She is wearing an oversized vintage gray hoodie, dark olive track pants, and clean white retro sneakers. Soft diffused winter daylight fills the scene with the Mediterranean ocean blurred in the background. Medium shot, candid street photo style with subtle 35mm film grain. Outfit: Oversized vintage gray hoodie over a sports top, olive green track pants, white sneakers, small silver hoop earrings, thin delicate gold chain necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "December in Tel Aviv means basketball weather without melting. My jump shot is still a work in progress, but the vibe is right. 🏀\n\nדצמבר בתל אביב זה מזג האוויר המושלם לכדורסל בחוץ בלי להישרף. הקליעה שלי עדיין בשיפוצים, אבל הסטייל לפחות 10 מתוך 10. 🏀\n\n#AIgenerated #virtualinfluencer #streetbasketball #telaviv #tomboystyle #תלאביב",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

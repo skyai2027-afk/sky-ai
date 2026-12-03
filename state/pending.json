@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-03_1238",
+ "created_ts": 1796294373,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-03_1238_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "Shooting hoops on a neighborhood basketball court near the Tel Aviv beach in the afternoon",
+    "outfit": "An oversized grey hoodie with the sleeves pushed up, black biker shorts, and white running sneakers, hair tied in a loose clip with a few strands framing her face",
+    "image_scene_prompt": "An outdoor neighborhood basketball court near the Tel Aviv coastline during a warm December afternoon. Sky is holding a basketball under one arm, standing casually on the asphalt with the sea and a pale winter sun blurred in the background. Natural candid lighting, slightly grainy phone camera style.",
+    "caption_en": "Practiced my jump shot today. Mostly realized I belong on the couch watching Deni Avdija. 🏀",
+    "caption_he": "התאמנתי היום על זריקות לסל. בעיקר הבנתי שאני שייכת לספה מול דני אבדיה.",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#basketball",
+     "#deniavdija",
+     "#telaviv",
+     "#תלאביב"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor neighborhood basketball court near the Tel Aviv coastline during a warm December afternoon. Sky is holding a basketball under one arm, standing casually on the asphalt with the sea and a pale winter sun blurred in the background. Natural candid lighting, slightly grainy phone camera style. Outfit: An oversized grey hoodie with the sleeves pushed up, black biker shorts, and white running sneakers, hair tied in a loose clip with a few strands framing her face. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Practiced my jump shot today. Mostly realized I belong on the couch watching Deni Avdija. 🏀\n\nהתאמנתי היום על זריקות לסל. בעיקר הבנתי שאני שייכת לספה מול דני אבדיה.\n\n#AIgenerated #virtualinfluencer #basketball #deniavdija #telaviv #תלאביב",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

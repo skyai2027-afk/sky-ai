@@ -1,28 +1,29 @@
 {
- "stamp": "2026-12-03_1238",
- "created_ts": 1796294373,
+ "stamp": "2026-12-03_2052",
+ "created_ts": 1796324118,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-03_1238_gen.jpg",
+   "image": "state/pending/2026-12-03_2052_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Shooting hoops on a neighborhood basketball court near the Tel Aviv beach in the afternoon",
-    "outfit": "An oversized grey hoodie with the sleeves pushed up, black biker shorts, and white running sneakers, hair tied in a loose clip with a few strands framing her face",
-    "image_scene_prompt": "An outdoor neighborhood basketball court near the Tel Aviv coastline during a warm December afternoon. Sky is holding a basketball under one arm, standing casually on the asphalt with the sea and a pale winter sun blurred in the background. Natural candid lighting, slightly grainy phone camera style.",
-    "caption_en": "Practiced my jump shot today. Mostly realized I belong on the couch watching Deni Avdija. 🏀",
-    "caption_he": "התאמנתי היום על זריקות לסל. בעיקר הבנתי שאני שייכת לספה מול דני אבדיה.",
+    "pillar": "fitness",
+    "scene": "A crisp winter morning run along the Tel Aviv beach promenade",
+    "outfit": "Oversized grey athletic hoodie, dark grey running leggings, white running sneakers, thin delicate gold chain necklace",
+    "image_scene_prompt": "A candid outdoor photo on the Tel Aviv beach promenade (Tayelet) after a morning run. The ocean and soft, overcast winter sky form the background. A young woman is standing casually near the stone sea wall, holding a simple black water bottle in one hand, looking off to the side with a relaxed posture. She wears an oversized light grey hoodie, dark grey sports leggings, and crisp white running sneakers. Photorealistic, warm ambient winter daylight, grainy 35mm film texture, eye-level medium portrait.",
+    "caption_en": "Winter morning runs in Tel Aviv hit different. The wind is cold, but at least it gives me a valid excuse to jog faster. 🏃‍♀️",
+    "caption_he": "ריצת בוקר חורפית בטיילת. הרוח אמנם מקפיאה, אבל לפחות זה תירוץ מצוין לרוץ מהר יותר. 🏃‍♀️",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#basketball",
-     "#deniavdija",
+     "#fitness",
+     "#running",
+     "#winterrun",
      "#telaviv",
      "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor neighborhood basketball court near the Tel Aviv coastline during a warm December afternoon. Sky is holding a basketball under one arm, standing casually on the asphalt with the sea and a pale winter sun blurred in the background. Natural candid lighting, slightly grainy phone camera style. Outfit: An oversized grey hoodie with the sleeves pushed up, black biker shorts, and white running sneakers, hair tied in a loose clip with a few strands framing her face. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid outdoor photo on the Tel Aviv beach promenade (Tayelet) after a morning run. The ocean and soft, overcast winter sky form the background. A young woman is standing casually near the stone sea wall, holding a simple black water bottle in one hand, looking off to the side with a relaxed posture. She wears an oversized light grey hoodie, dark grey sports leggings, and crisp white running sneakers. Photorealistic, warm ambient winter daylight, grainy 35mm film texture, eye-level medium portrait. Outfit: Oversized grey athletic hoodie, dark grey running leggings, white running sneakers, thin delicate gold chain necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Practiced my jump shot today. Mostly realized I belong on the couch watching Deni Avdija. 🏀\n\nהתאמנתי היום על זריקות לסל. בעיקר הבנתי שאני שייכת לספה מול דני אבדיה.\n\n#AIgenerated #virtualinfluencer #basketball #deniavdija #telaviv #תלאביב",
+   "caption": "Winter morning runs in Tel Aviv hit different. The wind is cold, but at least it gives me a valid excuse to jog faster. 🏃‍♀️\n\nריצת בוקר חורפית בטיילת. הרוח אמנם מקפיאה, אבל לפחות זה תירוץ מצוין לרוץ מהר יותר. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #fitness #running #winterrun #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

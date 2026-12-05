@@ -1,1 +1,33 @@
-null
+{
+ "stamp": "2026-12-05_1045",
+ "created_ts": 1796460444,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-05_1045_gen.jpg",
+   "post": {
+    "pillar": "fitness",
+    "scene": "A winter morning run along the Tel Aviv beach promenade (Tayelet).",
+    "outfit": "Oversized gray athletic hoodie, black running leggings, white sneakers, small silver hoop earrings.",
+    "image_scene_prompt": "Sky leaning against the railing of the Tel Aviv beach promenade, stretching after a run on a cool winter morning. She is wearing an oversized gray athletic hoodie over a dark sport top, black leggings, and white running shoes, with her light brown hair pulled back in a loose ponytail. The sea and soft winter daylight create a fresh, crisp atmosphere in the background. Candid eye-level shot with natural light and realistic photo texture.",
+    "caption_en": "Decided 16°C is officially perfect running weather. Mostly running on the promise of a hot drink right after. 🌊",
+    "caption_he": "החלטתי ש-16 מעלות זה רשמית מזג אוויר מושלם לריצה. כרגע מחזיקה מעמד בעיקר בזכות ההבטחה לקפה חם בסוף. 🏃‍♀️",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#telaviv",
+     "#תלאביב",
+     "#running",
+     "#winterin-tlv",
+     "#fitness"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky leaning against the railing of the Tel Aviv beach promenade, stretching after a run on a cool winter morning. She is wearing an oversized gray athletic hoodie over a dark sport top, black leggings, and white running shoes, with her light brown hair pulled back in a loose ponytail. The sea and soft winter daylight create a fresh, crisp atmosphere in the background. Candid eye-level shot with natural light and realistic photo texture. Outfit: Oversized gray athletic hoodie, black running leggings, white sneakers, small silver hoop earrings.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Decided 16°C is officially perfect running weather. Mostly running on the promise of a hot drink right after. 🌊\n\nהחלטתי ש-16 מעלות זה רשמית מזג אוויר מושלם לריצה. כרגע מחזיקה מעמד בעיקר בזכות ההבטחה לקפה חם בסוף. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #running #winterin-tlv #fitness",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

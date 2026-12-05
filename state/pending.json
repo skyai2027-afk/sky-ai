@@ -1,29 +1,28 @@
 {
- "stamp": "2026-12-05_1045",
- "created_ts": 1796460444,
+ "stamp": "2026-12-05_1943",
+ "created_ts": 1796492707,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-05_1045_gen.jpg",
+   "image": "state/pending/2026-12-05_1943_gen.jpg",
    "post": {
-    "pillar": "fitness",
-    "scene": "A winter morning run along the Tel Aviv beach promenade (Tayelet).",
-    "outfit": "Oversized gray athletic hoodie, black running leggings, white sneakers, small silver hoop earrings.",
-    "image_scene_prompt": "Sky leaning against the railing of the Tel Aviv beach promenade, stretching after a run on a cool winter morning. She is wearing an oversized gray athletic hoodie over a dark sport top, black leggings, and white running shoes, with her light brown hair pulled back in a loose ponytail. The sea and soft winter daylight create a fresh, crisp atmosphere in the background. Candid eye-level shot with natural light and realistic photo texture.",
-    "caption_en": "Decided 16°C is officially perfect running weather. Mostly running on the promise of a hot drink right after. 🌊",
-    "caption_he": "החלטתי ש-16 מעלות זה רשמית מזג אוויר מושלם לריצה. כרגע מחזיקה מעמד בעיקר בזכות ההבטחה לקפה חם בסוף. 🏃‍♀️",
+    "pillar": "sports",
+    "scene": "Resting at a seaside tennis court in Tel Aviv on a cool winter afternoon",
+    "outfit": "Dark olive oversized bomber jacket over a black athletic top, wide grey sweatpants, retro white sneakers, gold chain necklace",
+    "image_scene_prompt": "Sky sits casually on a bench beside a quiet outdoor tennis court near the Tel Aviv beach. She is leaning back comfortably, resting one hand on a tennis racket with a soft dry smile. The setting features soft December winter sunlight filtering through light clouds, with the ocean subtly visible in the background. She wears a dark olive green oversized bomber jacket over a black fitted athletic top, relaxed grey track pants, white sneakers, and small silver hoop earrings. Shot at eye level with natural photo-like grain and warm winter tones.",
+    "caption_en": "Came for a quick tennis match, stayed for the dramatic post-game break. At least the sea breeze doesn't judge my backhand. 🎾",
+    "caption_he": "באתי לשחק טניס, נשארתי לניתוח דרמטי של המנוחה בין המערכות. לפחות הרוח מהים לא שופטת את הבקהנד שלי. 🎾",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
      "#telaviv",
      "#תלאביב",
-     "#running",
-     "#winterin-tlv",
-     "#fitness"
+     "#tennislife",
+     "#tomboy style"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky leaning against the railing of the Tel Aviv beach promenade, stretching after a run on a cool winter morning. She is wearing an oversized gray athletic hoodie over a dark sport top, black leggings, and white running shoes, with her light brown hair pulled back in a loose ponytail. The sea and soft winter daylight create a fresh, crisp atmosphere in the background. Candid eye-level shot with natural light and realistic photo texture. Outfit: Oversized gray athletic hoodie, black running leggings, white sneakers, small silver hoop earrings.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky sits casually on a bench beside a quiet outdoor tennis court near the Tel Aviv beach. She is leaning back comfortably, resting one hand on a tennis racket with a soft dry smile. The setting features soft December winter sunlight filtering through light clouds, with the ocean subtly visible in the background. She wears a dark olive green oversized bomber jacket over a black fitted athletic top, relaxed grey track pants, white sneakers, and small silver hoop earrings. Shot at eye level with natural photo-like grain and warm winter tones. Outfit: Dark olive oversized bomber jacket over a black athletic top, wide grey sweatpants, retro white sneakers, gold chain necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Decided 16°C is officially perfect running weather. Mostly running on the promise of a hot drink right after. 🌊\n\nהחלטתי ש-16 מעלות זה רשמית מזג אוויר מושלם לריצה. כרגע מחזיקה מעמד בעיקר בזכות ההבטחה לקפה חם בסוף. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #running #winterin-tlv #fitness",
+   "caption": "Came for a quick tennis match, stayed for the dramatic post-game break. At least the sea breeze doesn't judge my backhand. 🎾\n\nבאתי לשחק טניס, נשארתי לניתוח דרמטי של המנוחה בין המערכות. לפחות הרוח מהים לא שופטת את הבקהנד שלי. 🎾\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #tennislife #tomboy style",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

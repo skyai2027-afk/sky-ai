@@ -1,28 +1,28 @@
 {
- "stamp": "2026-12-06_1045",
- "created_ts": 1796546794,
+ "stamp": "2026-12-06_1940",
+ "created_ts": 1796579167,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-06_1045_gen.jpg",
+   "image": "state/pending/2026-12-06_1940_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Sky resting on a bench at a sea-side tennis court in Tel Aviv on a crisp winter morning",
-    "outfit": "An oversized grey vintage hoodie over a dark sports top, dark loose athletic shorts, white tennis sneakers, thin gold necklace",
-    "image_scene_prompt": "An outdoor public tennis court in Tel Aviv near the beach on a crisp, bright winter morning with soft natural sunlight. Sky is sitting casually on a bench beside the court, leaning back relaxed with one arm resting on a tennis racket. Medium candid photo shot from a slightly low angle, warm film tones with subtle texture, green court surface and blue sky visible in the background.",
-    "caption_en": "December in Tel Aviv means playing tennis in short sleeves and faking a solid backhand. 🎾 Warm winter sun makes every missed hit look dramatic.",
-    "caption_he": "דצמבר בתל אביב אומר לשחק טניס בחוץ ולהעמיד פנים שיש לי באקהנד. 🎾 לפחות השמש החורפית פה מוציאה את זה פוטוגני.",
+    "pillar": "fitness",
+    "scene": "Sky running along the Tel Aviv promenade at sunset",
+    "outfit": "Grey sports crop top with an unzipped black hoodie, black athletic shorts, and running shoes, hair tied back loosely with a baseball cap",
+    "image_scene_prompt": "Sky is running along the Tel Aviv boardwalk during a warm winter sunset, with the Mediterranean Sea and waves in the background. She is captured in a natural motion shot, wearing an athletic crop top, an unzipped hoodie, and shorts, holding a water bottle. The lighting is golden and soft, with a cinematic street-photography feel.",
+    "caption_en": "Ran 7km just to outrun the urge to order pizza. It didn't work. 🏃‍♀️",
+    "caption_he": "רצתי 7 ק\"מ רק כדי לברוח מהדחף להזמין פיצה. זה לא עבד. 🍕",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#tennis",
-     "#sportslife",
+     "#fitness",
+     "#running",
      "#telaviv",
      "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor public tennis court in Tel Aviv near the beach on a crisp, bright winter morning with soft natural sunlight. Sky is sitting casually on a bench beside the court, leaning back relaxed with one arm resting on a tennis racket. Medium candid photo shot from a slightly low angle, warm film tones with subtle texture, green court surface and blue sky visible in the background. Outfit: An oversized grey vintage hoodie over a dark sports top, dark loose athletic shorts, white tennis sneakers, thin gold necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is running along the Tel Aviv boardwalk during a warm winter sunset, with the Mediterranean Sea and waves in the background. She is captured in a natural motion shot, wearing an athletic crop top, an unzipped hoodie, and shorts, holding a water bottle. The lighting is golden and soft, with a cinematic street-photography feel. Outfit: Grey sports crop top with an unzipped black hoodie, black athletic shorts, and running shoes, hair tied back loosely with a baseball cap. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "December in Tel Aviv means playing tennis in short sleeves and faking a solid backhand. 🎾 Warm winter sun makes every missed hit look dramatic.\n\nדצמבר בתל אביב אומר לשחק טניס בחוץ ולהעמיד פנים שיש לי באקהנד. 🎾 לפחות השמש החורפית פה מוציאה את זה פוטוגני.\n\n#AIgenerated #virtualinfluencer #tennis #sportslife #telaviv #תלאביב",
+   "caption": "Ran 7km just to outrun the urge to order pizza. It didn't work. 🏃‍♀️\n\nרצתי 7 ק\"מ רק כדי לברוח מהדחף להזמין פיצה. זה לא עבד. 🍕\n\n#AIgenerated #virtualinfluencer #fitness #running #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

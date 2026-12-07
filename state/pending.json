@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-07_1125",
+ "created_ts": 1796635555,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-07_1125_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "Shooting casual hoops at a public outdoor basketball court near the Tel Aviv beach on a crisp winter afternoon",
+    "outfit": "An oversized dark grey vintage hoodie, black athletic leggings, retro white sneakers, wearing small silver hoop earrings and a delicate gold necklace",
+    "image_scene_prompt": "Standing on a slightly worn asphalt public basketball court near the Tel Aviv beachfront on a clear December afternoon. She is leaning relaxed against the chain-link fence surrounding the court, casually resting a classic orange basketball under one arm. Soft, warm winter sunlight casts long low shadows across the ground, with palm trees and a hint of blue sea visible in the blurred distance. Medium eye-level shot with natural outdoor lighting and subtle film grain.",
+    "caption_en": "Winter in Tel Aviv means zero excuses to skip outdoor hoops. Working on my three-pointers before the sun dips. 🏀",
+    "caption_he": "חורף בתל אביב אומר שאין שום תירוץ להבריז מהמגרש. עובדת על השלשות שלי לפני שהשמש שוקעת. 🏀",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#telaviv",
+     "#תלאביב",
+     "#basketball",
+     "#streetstyle"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Standing on a slightly worn asphalt public basketball court near the Tel Aviv beachfront on a clear December afternoon. She is leaning relaxed against the chain-link fence surrounding the court, casually resting a classic orange basketball under one arm. Soft, warm winter sunlight casts long low shadows across the ground, with palm trees and a hint of blue sea visible in the blurred distance. Medium eye-level shot with natural outdoor lighting and subtle film grain. Outfit: An oversized dark grey vintage hoodie, black athletic leggings, retro white sneakers, wearing small silver hoop earrings and a delicate gold necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Winter in Tel Aviv means zero excuses to skip outdoor hoops. Working on my three-pointers before the sun dips. 🏀\n\nחורף בתל אביב אומר שאין שום תירוץ להבריז מהמגרש. עובדת על השלשות שלי לפני שהשמש שוקעת. 🏀\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #basketball #streetstyle",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

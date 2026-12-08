@@ -1,29 +1,28 @@
 {
- "stamp": "2026-12-08_1058",
- "created_ts": 1796720606,
+ "stamp": "2026-12-08_1952",
+ "created_ts": 1796752646,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-08_1058_gen.jpg",
+   "image": "state/pending/2026-12-08_1952_gen.jpg",
    "post": {
-    "pillar": "fitness",
-    "scene": "Morning run along the Tel Aviv promenade near the beach on a cool winter day",
-    "outfit": "An oversized light grey zip-up hoodie over a black sports top, high-waisted dark running tights, white sneakers, thin gold chain necklace, and small silver hoop earrings.",
-    "image_scene_prompt": "Leaning against the wooden railing of the seaside Tel Aviv boardwalk on a cool December morning, resting after a run with the sea softly blurred in the background. She holds a minimalist stainless steel water bottle, paused in a relaxed posture. Soft, natural winter daylight illuminates the scene with warm Mediterranean tones and a subtle film grain, taken from a candid eye-level perspective.",
-    "caption_en": "Winter running in Tel Aviv: 10% actual cardio, 90% convincing myself it's cold enough for a hoodie. 🏃‍♀️",
-    "caption_he": "ריצת חורף בתל אביב: 10% אירובי, 90% לנסות לשכנע את עצמי שמספיק קר פה בשביל קפוצ'ון. 🏃‍♀️",
+    "pillar": "sports",
+    "scene": "Sky holding a basketball on a neighborhood court in Tel Aviv on a cool winter evening",
+    "outfit": "Oversized vintage gray hoodie, loose dark track pants, classic white sneakers, small silver hoop earrings",
+    "image_scene_prompt": "An outdoor neighborhood basketball court in Tel Aviv illuminated by warm overhead floodlights on a cool winter evening. A young woman poses candidly, holding a classic orange basketball resting against her hip. She wears an oversized vintage gray hoodie, loose dark athletic track pants, and classic white sneakers. Shot on a 35mm lens with authentic film texture, soft urban street lighting, and a shallow depth of field.",
+    "caption_en": "Shooting some evening hoops to clear my head. My jumper still needs work, but at least I look the part. 🏀",
+    "caption_he": "קצת קליעות לסל בערב כדי לסדר את הראש. הקליעה שלי עדיין צריכה עבודה, אבל לפחות האאוטפיט עובד. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#fitness",
-     "#running",
+     "#basketball",
+     "#streetcourt",
      "#telaviv",
-     "#תלאביב",
-     "#healthylifestyle"
+     "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Leaning against the wooden railing of the seaside Tel Aviv boardwalk on a cool December morning, resting after a run with the sea softly blurred in the background. She holds a minimalist stainless steel water bottle, paused in a relaxed posture. Soft, natural winter daylight illuminates the scene with warm Mediterranean tones and a subtle film grain, taken from a candid eye-level perspective. Outfit: An oversized light grey zip-up hoodie over a black sports top, high-waisted dark running tights, white sneakers, thin gold chain necklace, and small silver hoop earrings.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor neighborhood basketball court in Tel Aviv illuminated by warm overhead floodlights on a cool winter evening. A young woman poses candidly, holding a classic orange basketball resting against her hip. She wears an oversized vintage gray hoodie, loose dark athletic track pants, and classic white sneakers. Shot on a 35mm lens with authentic film texture, soft urban street lighting, and a shallow depth of field. Outfit: Oversized vintage gray hoodie, loose dark track pants, classic white sneakers, small silver hoop earrings. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Winter running in Tel Aviv: 10% actual cardio, 90% convincing myself it's cold enough for a hoodie. 🏃‍♀️\n\nריצת חורף בתל אביב: 10% אירובי, 90% לנסות לשכנע את עצמי שמספיק קר פה בשביל קפוצ'ון. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #fitness #running #telaviv #תלאביב #healthylifestyle",
+   "caption": "Shooting some evening hoops to clear my head. My jumper still needs work, but at least I look the part. 🏀\n\nקצת קליעות לסל בערב כדי לסדר את הראש. הקליעה שלי עדיין צריכה עבודה, אבל לפחות האאוטפיט עובד. 🏀\n\n#AIgenerated #virtualinfluencer #basketball #streetcourt #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

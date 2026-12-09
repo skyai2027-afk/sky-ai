@@ -1,29 +1,29 @@
 {
- "stamp": "2026-12-09_1149",
- "created_ts": 1796809996,
+ "stamp": "2026-12-09_2015",
+ "created_ts": 1796840142,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-09_1149_gen.jpg",
+   "image": "state/pending/2026-12-09_2015_gen.jpg",
    "post": {
-    "pillar": "fitness",
-    "scene": "Sky running along the Tel Aviv promenade on a cool December morning with the sea in the background",
-    "outfit": "light grey sports hoodie worn open over a dark crop top, black running tights, white running shoes, hair tied back in a loose low ponytail",
-    "image_scene_prompt": "A candid eye-level photo of a young woman jogging along the Tel Aviv promenade during a cool December morning. The Mediterranean sea is visible in the background under soft, overcast winter light. She is captured mid-stride, looking slightly away from the camera with a relaxed expression. Natural outdoor lighting with muted sea tones and urban backdrop.",
-    "caption_en": "December running weather in Tel Aviv means I can finally run without melting. Still need that post-run smoothie though. 🥤",
-    "caption_he": "מזג אוויר ריצה של דצמבר בתל אביב אומר שאפשר סוף סוף לרוץ בלי להתרות. למרות שעדיין חייבת את הסמודי אחרי. 🥤",
+    "pillar": "sports",
+    "scene": "Nighttime basketball practice under floodlights at a Tel Aviv neighborhood court",
+    "outfit": "Oversized dark green vintage hoodie, relaxed grey sweatpants, white sneakers, silver hoop earrings",
+    "image_scene_prompt": "A candid eye-level mid shot of Sky standing on an outdoor asphalt basketball court at night, illuminated by warm overhead floodlights. She is casually holding a basketball against her side with one arm, wearing an oversized dark green sports hoodie over grey sweatpants and white sneakers. The background features silent city trees and streetlights, captured with natural film grain and soft ambient lighting.",
+    "caption_en": "Shot about fifty missed three-pointers tonight just to clear my head. At least the cardio counted. 🏀",
+    "caption_he": "זרקתי 50 פעם לסל הלילה ורובן אפילו לא פגעו בטבעת. לפחות הראות שלי קיבלו אימון. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#fitness",
-     "#running",
-     "#workout",
+     "#streetball",
+     "#basketball",
      "#telaviv",
-     "#תלאביב"
+     "#תלאביב",
+     "#nightworkout"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid eye-level photo of a young woman jogging along the Tel Aviv promenade during a cool December morning. The Mediterranean sea is visible in the background under soft, overcast winter light. She is captured mid-stride, looking slightly away from the camera with a relaxed expression. Natural outdoor lighting with muted sea tones and urban backdrop. Outfit: light grey sports hoodie worn open over a dark crop top, black running tights, white running shoes, hair tied back in a loose low ponytail. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid eye-level mid shot of Sky standing on an outdoor asphalt basketball court at night, illuminated by warm overhead floodlights. She is casually holding a basketball against her side with one arm, wearing an oversized dark green sports hoodie over grey sweatpants and white sneakers. The background features silent city trees and streetlights, captured with natural film grain and soft ambient lighting. Outfit: Oversized dark green vintage hoodie, relaxed grey sweatpants, white sneakers, silver hoop earrings. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "December running weather in Tel Aviv means I can finally run without melting. Still need that post-run smoothie though. 🥤\n\nמזג אוויר ריצה של דצמבר בתל אביב אומר שאפשר סוף סוף לרוץ בלי להתרות. למרות שעדיין חייבת את הסמודי אחרי. 🥤\n\n#AIgenerated #virtualinfluencer #fitness #running #workout #telaviv #תלאביב",
+   "caption": "Shot about fifty missed three-pointers tonight just to clear my head. At least the cardio counted. 🏀\n\nזרקתי 50 פעם לסל הלילה ורובן אפילו לא פגעו בטבעת. לפחות הראות שלי קיבלו אימון. 🏀\n\n#AIgenerated #virtualinfluencer #streetball #basketball #telaviv #תלאביב #nightworkout",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

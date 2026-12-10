@@ -1,1 +1,33 @@
-null
+{
+ "stamp": "2026-12-10_1157",
+ "created_ts": 1796896718,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-10_1157_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "Sky holding a basketball on an outdoor court in Tel Aviv on a cool winter afternoon",
+    "outfit": "An oversized grey vintage pullover hoodie, dark loose track pants, white classic sneakers, and small silver hoop earrings.",
+    "image_scene_prompt": "Sky leaning against the fence of a neighborhood outdoor basketball court in Tel Aviv on a cool, overcast December afternoon. She is holding a basketball under one arm in a relaxed pose. Soft diffused winter daylight, medium shot captured at eye level with a casual smartphone photo aesthetic. The background shows an outdoor hoop and soft blurred Florentin urban street context.",
+    "caption_en": "December in Tel Aviv means hoodie weather on the court. My jump shot is still broken, but at least the vibe is right. 🏀",
+    "caption_he": "דצמבר בתל אביב זה מזג אוויר מושלם לקפוצ'ון ומגרש. הקליעה שלי עדיין שבורה, אבל לפחות האווירה עובדת. 🏀",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#streetbasketball",
+     "#telaviv",
+     "#תלאביב",
+     "#sportstyle",
+     "#tomboyfashion"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky leaning against the fence of a neighborhood outdoor basketball court in Tel Aviv on a cool, overcast December afternoon. She is holding a basketball under one arm in a relaxed pose. Soft diffused winter daylight, medium shot captured at eye level with a casual smartphone photo aesthetic. The background shows an outdoor hoop and soft blurred Florentin urban street context. Outfit: An oversized grey vintage pullover hoodie, dark loose track pants, white classic sneakers, and small silver hoop earrings.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "December in Tel Aviv means hoodie weather on the court. My jump shot is still broken, but at least the vibe is right. 🏀\n\nדצמבר בתל אביב זה מזג אוויר מושלם לקפוצ'ון ומגרש. הקליעה שלי עדיין שבורה, אבל לפחות האווירה עובדת. 🏀\n\n#AIgenerated #virtualinfluencer #streetbasketball #telaviv #תלאביב #sportstyle #tomboyfashion",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

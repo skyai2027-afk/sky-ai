@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-12_1117",
+ "created_ts": 1797067099,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-12_1117_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "Catching her breath on a bench at the outdoor coastal tennis courts in Tel Aviv on a crisp Saturday morning.",
+    "outfit": "Oversized forest green retro nylon windbreaker unzipped over a ribbed heather grey tank top, relaxed black athletic shorts, white tennis sneakers with crew socks, and a backwards black cotton dad cap.",
+    "image_scene_prompt": "Sitting relaxed on a weathered green court bench during a tennis break, holding a slightly scuffed tennis racket resting casually between her knees, with a couple of tennis balls lying on the hard court nearby. Natural, crisp December morning sunlight filtering through, casting soft shadows, with subtle coastal light in the blurred background. Shot at eye level with a natural 35mm film photo texture, warm tones, and realistic depth of field.",
+    "caption_en": "My backhand is completely unpredictable, but at least I look like I know what I'm doing. 🎾",
+    "caption_he": "הבקהנד שלי הוא בעיקר תפילה, אבל לפחות הסטייל על המגרש עובד.",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#tennis",
+     "#weekendvibes",
+     "#telaviv",
+     "#תלאביב"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sitting relaxed on a weathered green court bench during a tennis break, holding a slightly scuffed tennis racket resting casually between her knees, with a couple of tennis balls lying on the hard court nearby. Natural, crisp December morning sunlight filtering through, casting soft shadows, with subtle coastal light in the blurred background. Shot at eye level with a natural 35mm film photo texture, warm tones, and realistic depth of field. Outfit: Oversized forest green retro nylon windbreaker unzipped over a ribbed heather grey tank top, relaxed black athletic shorts, white tennis sneakers with crew socks, and a backwards black cotton dad cap.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "My backhand is completely unpredictable, but at least I look like I know what I'm doing. 🎾\n\nהבקהנד שלי הוא בעיקר תפילה, אבל לפחות הסטייל על המגרש עובד.\n\n#AIgenerated #virtualinfluencer #tennis #weekendvibes #telaviv #תלאביב",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

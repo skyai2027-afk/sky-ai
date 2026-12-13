@@ -1,28 +1,28 @@
 {
- "stamp": "2026-12-13_1141",
- "created_ts": 1797154919,
+ "stamp": "2026-12-13_1958",
+ "created_ts": 1797184998,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-13_1141_gen.jpg",
+   "image": "state/pending/2026-12-13_1958_gen.jpg",
    "post": {
-    "pillar": "fitness",
-    "scene": "Morning pause during a run along the Tel Aviv beach promenade",
-    "outfit": "Light grey open zip-up hoodie over a dark sports top, black high-waisted leggings, white running sneakers",
-    "image_scene_prompt": "Sky taking a brief pause during a morning run along the Tel Aviv boardwalk, leaning casually against the railing overlooking the winter sea. She wears an open light grey zip-up hoodie over a simple dark sports bra top, black running leggings, white sneakers, and her signature delicate gold chain. Soft winter morning sunlight, mild coastal haze, natural candid street shot with a film photography feel.",
-    "caption_en": "Decided to start Sunday with a run on the tayelet. The wind had other plans for my hair, but at least the sea looks good.",
-    "caption_he": "החלטתי לפתוח את ראשון בריצה בטיילת. לרוח היו תכניות אחרות לשיער שלי, אבל לפחות הים נראה טוב.",
+    "pillar": "sports",
+    "scene": "Shooting hoops on an outdoor neighborhood basketball court on a cool Tel Aviv evening",
+    "outfit": "Oversized charcoal zip-up hoodie over a plain heather grey tee, relaxed black track pants, clean white sneakers, and a backwards navy baseball cap",
+    "image_scene_prompt": "Candid medium shot on an outdoor urban asphalt basketball court under warm overhead floodlights on a crisp evening. She is resting casually against a chain-link fence, holding an orange basketball securely tucked under one arm. The background features blurred city apartment lights and court markings under the ambient night glow. 35mm film aesthetic with soft natural grain and authentic street sports atmosphere.",
+    "caption_en": "Nothing resets a Sunday evening quite like bricking three-pointers in the cold. 🏀",
+    "caption_he": "שום דבר לא מאפס את הראש בראשון בערב כמו להחטיא שלשות בקור. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#fitness",
-     "#morningrun",
      "#telaviv",
-     "#תלאביב"
+     "#תלאביב",
+     "#streetball",
+     "#hoops"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky taking a brief pause during a morning run along the Tel Aviv boardwalk, leaning casually against the railing overlooking the winter sea. She wears an open light grey zip-up hoodie over a simple dark sports bra top, black running leggings, white sneakers, and her signature delicate gold chain. Soft winter morning sunlight, mild coastal haze, natural candid street shot with a film photography feel. Outfit: Light grey open zip-up hoodie over a dark sports top, black high-waisted leggings, white running sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Candid medium shot on an outdoor urban asphalt basketball court under warm overhead floodlights on a crisp evening. She is resting casually against a chain-link fence, holding an orange basketball securely tucked under one arm. The background features blurred city apartment lights and court markings under the ambient night glow. 35mm film aesthetic with soft natural grain and authentic street sports atmosphere. Outfit: Oversized charcoal zip-up hoodie over a plain heather grey tee, relaxed black track pants, clean white sneakers, and a backwards navy baseball cap. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Decided to start Sunday with a run on the tayelet. The wind had other plans for my hair, but at least the sea looks good.\n\nהחלטתי לפתוח את ראשון בריצה בטיילת. לרוח היו תכניות אחרות לשיער שלי, אבל לפחות הים נראה טוב.\n\n#AIgenerated #virtualinfluencer #fitness #morningrun #telaviv #תלאביב",
+   "caption": "Nothing resets a Sunday evening quite like bricking three-pointers in the cold. 🏀\n\nשום דבר לא מאפס את הראש בראשון בערב כמו להחטיא שלשות בקור. 🏀\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #streetball #hoops",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

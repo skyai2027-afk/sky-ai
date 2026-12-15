@@ -1,1 +1,33 @@
-null
+{
+ "stamp": "2026-12-15_1512",
+ "created_ts": 1797340488,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-15_1512_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "Sky leaning against the fence at a seaside tennis court in Tel Aviv on a cool winter afternoon",
+    "outfit": "An oversized vintage heather-grey hoodie layered over dark athletic shorts, white retro tennis sneakers, long white socks, with a delicate gold chain necklace peeking out.",
+    "image_scene_prompt": "Sky is resting casually against the perimeter chain-link fence of an outdoor blue-surfaced tennis court near the beach in Tel Aviv. She holds a tennis racket lightly in one hand, standing in a relaxed pose after a game. Soft golden winter afternoon light streams in from the side, illuminating the court with warm highlights and gentle shadows. Palm trees and a hint of the ocean are visible softly blurred in the background. Medium shot, realistic 35mm candid photo feel with slight film grain.",
+    "caption_en": "Tennis by the sea in December. Half my shots go straight into the wind, but at least the winter sun is hitting right. 🎾",
+    "caption_he": "טניס מול הים בדצמבר. חצי מהחבטות שלי עפות ישר לתוך הרוח, אבל לפחות השמש של החורף מדויקת. 🎾",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#tennis",
+     "#sportslife",
+     "#telaviv",
+     "#תלאביב",
+     "#winterintelaviv"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is resting casually against the perimeter chain-link fence of an outdoor blue-surfaced tennis court near the beach in Tel Aviv. She holds a tennis racket lightly in one hand, standing in a relaxed pose after a game. Soft golden winter afternoon light streams in from the side, illuminating the court with warm highlights and gentle shadows. Palm trees and a hint of the ocean are visible softly blurred in the background. Medium shot, realistic 35mm candid photo feel with slight film grain. Outfit: An oversized vintage heather-grey hoodie layered over dark athletic shorts, white retro tennis sneakers, long white socks, with a delicate gold chain necklace peeking out.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Tennis by the sea in December. Half my shots go straight into the wind, but at least the winter sun is hitting right. 🎾\n\nטניס מול הים בדצמבר. חצי מהחבטות שלי עפות ישר לתוך הרוח, אבל לפחות השמש של החורף מדויקת. 🎾\n\n#AIgenerated #virtualinfluencer #tennis #sportslife #telaviv #תלאביב #winterintelaviv",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

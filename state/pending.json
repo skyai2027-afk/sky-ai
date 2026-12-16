@@ -1,28 +1,28 @@
 {
- "stamp": "2026-12-16_0953",
- "created_ts": 1797408037,
+ "stamp": "2026-12-16_2042",
+ "created_ts": 1797446614,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-16_0953_gen.jpg",
+   "image": "state/pending/2026-12-16_2042_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Playing tennis on a coastal court in Tel Aviv on a chilly winter morning",
-    "outfit": "An oversized ash-grey pullover hoodie over black athletic leggings, white tennis sneakers, small silver hoop earrings, and a delicate gold necklace",
-    "image_scene_prompt": "Standing outdoors on a hardcourt tennis court near the Tel Aviv seaside on a cool, overcast morning. She is leaning against the black chain-link fence holding a tennis racquet loosely in one hand, with yellow tennis balls scattered on the green court surface near her sneakers. Warm natural morning light with mild winter haze, candid street photography shot taken from eye-level with subtle film grain.",
-    "caption_en": "Chasing tennis balls across the court at 9 AM. Turns out my backhand needs as much work as my morning routine. 🎾",
-    "caption_he": "לרדוף אחרי כדורי טניס במגרש ב-9 בבוקר. מתברר שהבקהנד שלי צריך לעבור אותה סדרת חינוך כמו ההתעוררות שלי. 🎾",
+    "pillar": "fitness",
+    "scene": "Cool evening jog along the Tel Aviv promenade near the winter coast",
+    "outfit": "Dark grey oversized zip-up running hoodie over a black sports top, black athletic leggings, white running shoes, small silver hoop earrings.",
+    "image_scene_prompt": "Sky is leaning casually against the low stone sea wall along the Tel Aviv boardwalk at night, taking a breather after a workout. The dark Mediterranean Sea and softly blurred city coast lights stretch into the distance under the cool night sky. Street lamps project warm, atmospheric lighting onto her dark zip-up hoodie and running outfit. Captured with a realistic, slightly grainy film-camera style, eye-level wide portrait shot.",
+    "caption_en": "Night runs in December: 10% cardio, 90% convincing myself the sea breeze is refreshing and not cold. Anything for post-workout coffee. ☕",
+    "caption_he": "ריצת ערב בדצמבר: 10% כושר, 90% לשכנע את עצמי שהרוח מהים היא מרעננת ולא קפואה. הכל בשביל הקפה בסוף. ☕",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#tennislife",
-     "#morningworkout",
+     "#nightrun",
+     "#fitness",
      "#telaviv",
      "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Standing outdoors on a hardcourt tennis court near the Tel Aviv seaside on a cool, overcast morning. She is leaning against the black chain-link fence holding a tennis racquet loosely in one hand, with yellow tennis balls scattered on the green court surface near her sneakers. Warm natural morning light with mild winter haze, candid street photography shot taken from eye-level with subtle film grain. Outfit: An oversized ash-grey pullover hoodie over black athletic leggings, white tennis sneakers, small silver hoop earrings, and a delicate gold necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is leaning casually against the low stone sea wall along the Tel Aviv boardwalk at night, taking a breather after a workout. The dark Mediterranean Sea and softly blurred city coast lights stretch into the distance under the cool night sky. Street lamps project warm, atmospheric lighting onto her dark zip-up hoodie and running outfit. Captured with a realistic, slightly grainy film-camera style, eye-level wide portrait shot. Outfit: Dark grey oversized zip-up running hoodie over a black sports top, black athletic leggings, white running shoes, small silver hoop earrings.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Chasing tennis balls across the court at 9 AM. Turns out my backhand needs as much work as my morning routine. 🎾\n\nלרדוף אחרי כדורי טניס במגרש ב-9 בבוקר. מתברר שהבקהנד שלי צריך לעבור אותה סדרת חינוך כמו ההתעוררות שלי. 🎾\n\n#AIgenerated #virtualinfluencer #tennislife #morningworkout #telaviv #תלאביב",
+   "caption": "Night runs in December: 10% cardio, 90% convincing myself the sea breeze is refreshing and not cold. Anything for post-workout coffee. ☕\n\nריצת ערב בדצמבר: 10% כושר, 90% לשכנע את עצמי שהרוח מהים היא מרעננת ולא קפואה. הכל בשביל הקפה בסוף. ☕\n\n#AIgenerated #virtualinfluencer #nightrun #fitness #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

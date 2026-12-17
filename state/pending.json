@@ -1,29 +1,29 @@
 {
- "stamp": "2026-12-17_1655",
- "created_ts": 1797519813,
+ "stamp": "2026-12-17_2258",
+ "created_ts": 1797541193,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-17_1655_gen.jpg",
+   "image": "state/pending/2026-12-17_2258_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Shooting casual hoops at a local outdoor basketball court in Tel Aviv during late afternoon",
-    "outfit": "Oversized dark grey zip hoodie over a black sports top, black athletic leggings, retro white sneakers",
-    "image_scene_prompt": "Sky is standing on an outdoor concrete basketball court in Tel Aviv during the cool late afternoon winter light. She is leaning casually against the chain-link court fence, holding a basketball under one arm. She wears an oversized dark grey zip hoodie over a black sports top, fitted black leggings, and crisp white sneakers. Soft early evening urban light creates long shadows across the court surface. Medium wide shot, shot on vintage 35mm film with soft grainy texture and natural tones.",
-    "caption_en": "Tried shooting some hoops to warm up this afternoon. Turns out my jumper is just as cold as the December wind. 🏀",
-    "caption_he": "ירדתי לקלוע כמה כדורים במגרש כדי להתחמם קצת. מסתבר שבאחוזים שלי עדיף לעבור לקפה. 🏀",
+    "pillar": "fitness",
+    "scene": "Sky running along the Tel Aviv promenade at sunset",
+    "outfit": "Grey sports bra, an open black oversized zip hoodie, dark grey running shorts, and white running shoes",
+    "image_scene_prompt": "A candid shot of a young woman jogging along the Tel Aviv boardwalk during a warm winter sunset. The sky glows with orange and purple hues over the Mediterranean Sea in the background. She has a relaxed stride, wearing a casual zip hoodie over a sports top, with the salty sea breeze catching her hair. Natural lighting, handheld photography style.",
+    "caption_en": "Chasing the sunset along the promenade. Mostly just trying to outrun my own laziness. 🌅",
+    "caption_he": "רודפת אחרי השקיעה בטיילת. בעיקר מנסה לברוח מהעצלנות של עצמי. 🌅",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#streetball",
-     "#hoops",
-     "#winterin-tlv",
+     "#fitness",
+     "#running",
+     "#sunset",
      "#telaviv",
      "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is standing on an outdoor concrete basketball court in Tel Aviv during the cool late afternoon winter light. She is leaning casually against the chain-link court fence, holding a basketball under one arm. She wears an oversized dark grey zip hoodie over a black sports top, fitted black leggings, and crisp white sneakers. Soft early evening urban light creates long shadows across the court surface. Medium wide shot, shot on vintage 35mm film with soft grainy texture and natural tones. Outfit: Oversized dark grey zip hoodie over a black sports top, black athletic leggings, retro white sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid shot of a young woman jogging along the Tel Aviv boardwalk during a warm winter sunset. The sky glows with orange and purple hues over the Mediterranean Sea in the background. She has a relaxed stride, wearing a casual zip hoodie over a sports top, with the salty sea breeze catching her hair. Natural lighting, handheld photography style. Outfit: Grey sports bra, an open black oversized zip hoodie, dark grey running shorts, and white running shoes. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Tried shooting some hoops to warm up this afternoon. Turns out my jumper is just as cold as the December wind. 🏀\n\nירדתי לקלוע כמה כדורים במגרש כדי להתחמם קצת. מסתבר שבאחוזים שלי עדיף לעבור לקפה. 🏀\n\n#AIgenerated #virtualinfluencer #streetball #hoops #winterin-tlv #telaviv #תלאביב",
+   "caption": "Chasing the sunset along the promenade. Mostly just trying to outrun my own laziness. 🌅\n\nרודפת אחרי השקיעה בטיילת. בעיקר מנסה לברוח מהעצלנות של עצמי. 🌅\n\n#AIgenerated #virtualinfluencer #fitness #running #sunset #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

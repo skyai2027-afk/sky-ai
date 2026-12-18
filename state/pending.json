@@ -1,28 +1,29 @@
 {
- "stamp": "2026-12-18_1645",
- "created_ts": 1797605505,
+ "stamp": "2026-12-18_2257",
+ "created_ts": 1797627659,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-18_1645_gen.jpg",
+   "image": "state/pending/2026-12-18_2257_gen.jpg",
    "post": {
     "pillar": "fitness",
-    "scene": "resting along the Tel Aviv boardwalk during a winter sunset run",
-    "outfit": "oversized dark grey zip-up hoodie worn over a black crop sports top, high-waisted black running leggings, white sneakers",
-    "image_scene_prompt": "Sky is leaning casually against the wooden railing of the Tel Aviv seaside promenade, pausing during a late afternoon run with the calm sea behind her. She wears an open dark grey zip-up hoodie over a black sports top, fitted black athletic leggings, and white running sneakers. Soft winter golden hour lighting illuminates the scene, with rich orange and subtle blue tones in the twilight sky. Medium shot captured with a natural, grainy 35mm film aesthetic and authentic outdoor light.",
-    "caption_en": "December sunset runs along the coast. The cool sea breeze is great, but let's be honest, I'm mostly pacing myself toward dinner.",
-    "caption_he": "ריצת שקיעה של דצמבר בטיילת. האוויר הקר מול הים מדהים, אבל בואו נודה באמת — רצתי בעיקר לכיוון ארוחת הערב.",
+    "scene": "Taking a quick breather during a chilly night run along the Tel Aviv promenade",
+    "outfit": "An oversized black athletic windbreaker over a dark grey sports top, black running tights, white running sneakers",
+    "image_scene_prompt": "Sky is leaning back against the concrete balustrade of the Tel Aviv beach promenade at night in winter, taking a break from running. The damp pavement reflects warm streetlight, with dark ocean waves visible in the distant background. She wears an oversized black windbreaker over a dark grey workout top, black running leggings, and white running sneakers. Shot candidly like a phone camera photo, low warm artificial streetlight, cool moody night tones, slight grain.",
+    "caption_en": "Winter night runs in Tel Aviv hit different. 50% cardio, 50% convincing myself it's actually cold enough for a windbreaker. 🏃‍♀️",
+    "caption_he": "ריצת לילה בחורף התל אביבי. 50% אירובי, 50% לשכנע את עצמי שמספיק קר בחוץ בשביל הג'קט הזה. 🏃‍♀️",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
+     "#nightrun",
      "#telaviv",
+     "#fitness",
      "#תלאביב",
-     "#winterrunning",
-     "#fitnesstlm"
+     "#running"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is leaning casually against the wooden railing of the Tel Aviv seaside promenade, pausing during a late afternoon run with the calm sea behind her. She wears an open dark grey zip-up hoodie over a black sports top, fitted black athletic leggings, and white running sneakers. Soft winter golden hour lighting illuminates the scene, with rich orange and subtle blue tones in the twilight sky. Medium shot captured with a natural, grainy 35mm film aesthetic and authentic outdoor light. Outfit: oversized dark grey zip-up hoodie worn over a black crop sports top, high-waisted black running leggings, white sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is leaning back against the concrete balustrade of the Tel Aviv beach promenade at night in winter, taking a break from running. The damp pavement reflects warm streetlight, with dark ocean waves visible in the distant background. She wears an oversized black windbreaker over a dark grey workout top, black running leggings, and white running sneakers. Shot candidly like a phone camera photo, low warm artificial streetlight, cool moody night tones, slight grain. Outfit: An oversized black athletic windbreaker over a dark grey sports top, black running tights, white running sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "December sunset runs along the coast. The cool sea breeze is great, but let's be honest, I'm mostly pacing myself toward dinner.\n\nריצת שקיעה של דצמבר בטיילת. האוויר הקר מול הים מדהים, אבל בואו נודה באמת — רצתי בעיקר לכיוון ארוחת הערב.\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #winterrunning #fitnesstlm",
+   "caption": "Winter night runs in Tel Aviv hit different. 50% cardio, 50% convincing myself it's actually cold enough for a windbreaker. 🏃‍♀️\n\nריצת לילה בחורף התל אביבי. 50% אירובי, 50% לשכנע את עצמי שמספיק קר בחוץ בשביל הג'קט הזה. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #nightrun #telaviv #fitness #תלאביב #running",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

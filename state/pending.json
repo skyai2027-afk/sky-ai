@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-19_1554",
+ "created_ts": 1797688807,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-19_1554_gen.jpg",
+   "post": {
+    "pillar": "fitness",
+    "scene": "Sky running along the Tel Aviv promenade on a cool winter afternoon.",
+    "outfit": "grey sports crop top with an open black hoodie, loose athletic shorts, and running shoes",
+    "image_scene_prompt": "A 24-year-old woman running along the Tel Aviv boardwalk with the Mediterranean Sea in the background under a soft winter late-afternoon sky. She is caught in a candid motion shot, looking slightly ahead with a focused expression, wearing a loose hoodie over a sports top. Natural warm sunlight, casual smartphone photo style, slight grain.",
+    "caption_en": "Ran 8km this morning. Mostly to justify the croissant later. 🥐",
+    "caption_he": "רצתי 8 ק\"מ היום. בעיקר כדי להצדיק את הקרואסון שיבוא אחר כך. 🥐",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#fitness",
+     "#running",
+     "#telaviv",
+     "#טלאביב"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A 24-year-old woman running along the Tel Aviv boardwalk with the Mediterranean Sea in the background under a soft winter late-afternoon sky. She is caught in a candid motion shot, looking slightly ahead with a focused expression, wearing a loose hoodie over a sports top. Natural warm sunlight, casual smartphone photo style, slight grain. Outfit: grey sports crop top with an open black hoodie, loose athletic shorts, and running shoes. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Ran 8km this morning. Mostly to justify the croissant later. 🥐\n\nרצתי 8 ק\"מ היום. בעיקר כדי להצדיק את הקרואסון שיבוא אחר כך. 🥐\n\n#AIgenerated #virtualinfluencer #fitness #running #telaviv #טלאביב",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

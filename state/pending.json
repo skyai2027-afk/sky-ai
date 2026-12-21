@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-21_1940",
+ "created_ts": 1797874907,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-21_1940_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "shooting hoops at an outdoor neighborhood basketball court in Tel Aviv on a cool winter afternoon",
+    "outfit": "an oversized grey hoodie, loose joggers, and white sneakers, with her hair tied back in a loose claw clip",
+    "image_scene_prompt": "Sky standing on an outdoor asphalt basketball court in Tel Aviv, holding a basketball casually under one arm, looking at the camera with a relaxed smile. The late afternoon winter sun casts long soft shadows. In the background, urban buildings and wire fences under a clear, cool sky. Realistic smartphone photography, natural lighting, candid shot.",
+    "caption_en": "Working on my jumper. Mostly hoping I don't hit the fence again. 🏀",
+    "caption_he": "מתאמנת על זריקות לסל. בעיקר מקווה לא לפגוע בגדר שוב.",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#basketball",
+     "#sports",
+     "#telaviv",
+     "#תלאביב"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky standing on an outdoor asphalt basketball court in Tel Aviv, holding a basketball casually under one arm, looking at the camera with a relaxed smile. The late afternoon winter sun casts long soft shadows. In the background, urban buildings and wire fences under a clear, cool sky. Realistic smartphone photography, natural lighting, candid shot. Outfit: an oversized grey hoodie, loose joggers, and white sneakers, with her hair tied back in a loose claw clip. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Working on my jumper. Mostly hoping I don't hit the fence again. 🏀\n\nמתאמנת על זריקות לסל. בעיקר מקווה לא לפגוע בגדר שוב.\n\n#AIgenerated #virtualinfluencer #basketball #sports #telaviv #תלאביב",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

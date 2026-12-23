@@ -1,29 +1,28 @@
 {
- "stamp": "2026-12-23_1735",
- "created_ts": 1798040191,
+ "stamp": "2026-12-23_2350",
+ "created_ts": 1798062723,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-23_1735_gen.jpg",
+   "image": "state/pending/2026-12-23_2350_gen.jpg",
    "post": {
-    "pillar": "fitness",
-    "scene": "Sky resting on a sea-facing ledge along the Tel Aviv promenade after a chilly evening run.",
-    "outfit": "Oversized dark grey zip-up hoodie worn open over a black sports top, dark navy running tights, white running sneakers, and a thin gold chain necklace.",
-    "image_scene_prompt": "Nighttime shot on the Tel Aviv promenade. Sky sits relaxed on a low concrete ledge near the beach railings after an evening run, resting one arm on her knee. Soft warm streetlight illuminating her, with blurry city lights and palm trees in the background. Wearing an oversized dark grey zip hoodie over a dark crop sports top, navy fitness tights, and white sneakers. Candid 35mm street photography style with natural film grain and moody low-light atmosphere.",
-    "caption_en": "Decided to try an evening run in late December. Turns out icy sea wind is fantastic motivation to finish faster. 🏃‍♀️",
-    "caption_he": "החלטתי לצאת לריצת ערב בסוף דצמבר. מסתבר שרוח קרה מהים זו הדרך הכי מהירה לשבור שיא אישי. 🏃‍♀️",
+    "pillar": "sports",
+    "scene": "Sky holding a basketball at an outdoor court in Tel Aviv on a cool winter afternoon",
+    "outfit": "Oversized light gray hoodie, dark relaxed track pants, white sneakers, delicate gold chain necklace, small silver hoop earrings",
+    "image_scene_prompt": "Sky stands on an outdoor neighborhood basketball court in Tel Aviv during a late winter afternoon. She is leaning casually against the chain-link court fence, holding a classic orange basketball under one arm. She wears an oversized light gray hoodie, relaxed dark joggers, and clean white sneakers. Warm soft winter sunlight casts low long shadows on the worn concrete floor, captured in a photorealistic candid medium shot with natural phone photography feel.",
+    "caption_en": "My jump shot is purely theoretical, but at least the hoodie keeps me warm. Winter hoops hit different. 🏀",
+    "caption_he": "הג'אמפ שוט שלי הוא בעיקר תיאורטי, אבל לפחות הקפוצ'ון מחמם. כדורסל בחורף זה אופי. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#nightrun",
      "#telaviv",
      "#תלאביב",
-     "#fitnesstracker",
-     "#tomboy style"
+     "#streetball",
+     "#hoops"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Nighttime shot on the Tel Aviv promenade. Sky sits relaxed on a low concrete ledge near the beach railings after an evening run, resting one arm on her knee. Soft warm streetlight illuminating her, with blurry city lights and palm trees in the background. Wearing an oversized dark grey zip hoodie over a dark crop sports top, navy fitness tights, and white sneakers. Candid 35mm street photography style with natural film grain and moody low-light atmosphere. Outfit: Oversized dark grey zip-up hoodie worn open over a black sports top, dark navy running tights, white running sneakers, and a thin gold chain necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky stands on an outdoor neighborhood basketball court in Tel Aviv during a late winter afternoon. She is leaning casually against the chain-link court fence, holding a classic orange basketball under one arm. She wears an oversized light gray hoodie, relaxed dark joggers, and clean white sneakers. Warm soft winter sunlight casts low long shadows on the worn concrete floor, captured in a photorealistic candid medium shot with natural phone photography feel. Outfit: Oversized light gray hoodie, dark relaxed track pants, white sneakers, delicate gold chain necklace, small silver hoop earrings. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Decided to try an evening run in late December. Turns out icy sea wind is fantastic motivation to finish faster. 🏃‍♀️\n\nהחלטתי לצאת לריצת ערב בסוף דצמבר. מסתבר שרוח קרה מהים זו הדרך הכי מהירה לשבור שיא אישי. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #nightrun #telaviv #תלאביב #fitnesstracker #tomboy style",
+   "caption": "My jump shot is purely theoretical, but at least the hoodie keeps me warm. Winter hoops hit different. 🏀\n\nהג'אמפ שוט שלי הוא בעיקר תיאורטי, אבל לפחות הקפוצ'ון מחמם. כדורסל בחורף זה אופי. 🏀\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #streetball #hoops",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

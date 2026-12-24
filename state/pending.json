@@ -1,28 +1,28 @@
 {
- "stamp": "2026-12-23_2350",
- "created_ts": 1798062723,
+ "stamp": "2026-12-24_1729",
+ "created_ts": 1798126205,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-23_2350_gen.jpg",
+   "image": "state/pending/2026-12-24_1729_gen.jpg",
    "post": {
     "pillar": "sports",
-    "scene": "Sky holding a basketball at an outdoor court in Tel Aviv on a cool winter afternoon",
-    "outfit": "Oversized light gray hoodie, dark relaxed track pants, white sneakers, delicate gold chain necklace, small silver hoop earrings",
-    "image_scene_prompt": "Sky stands on an outdoor neighborhood basketball court in Tel Aviv during a late winter afternoon. She is leaning casually against the chain-link court fence, holding a classic orange basketball under one arm. She wears an oversized light gray hoodie, relaxed dark joggers, and clean white sneakers. Warm soft winter sunlight casts low long shadows on the worn concrete floor, captured in a photorealistic candid medium shot with natural phone photography feel.",
-    "caption_en": "My jump shot is purely theoretical, but at least the hoodie keeps me warm. Winter hoops hit different. 🏀",
-    "caption_he": "הג'אמפ שוט שלי הוא בעיקר תיאורטי, אבל לפחות הקפוצ'ון מחמם. כדורסל בחורף זה אופי. 🏀",
+    "scene": "Sky standing on an outdoor basketball court in Tel Aviv at dusk under floodlights, holding a basketball.",
+    "outfit": "Oversized dark grey sport hoodie, loose dark joggers, retro white sneakers, thin delicate gold chain necklace.",
+    "image_scene_prompt": "An outdoor street basketball court in Tel Aviv at twilight, lit by warm overhead floodlights against a cool dark blue evening sky. Sky is standing near the net, leaning casually against the chain-link fence, holding a basketball on her hip. She is wearing an oversized dark grey sport hoodie, loose black joggers, and retro white sneakers. Shot on a 35mm film camera style, natural night street lighting with high contrast and slight warmth.",
+    "caption_en": "Shooting hoops at night is way cheaper than therapy. And honestly, much more effective. 🏀",
+    "caption_he": "לזרוק לסל בלילה זה הרבה יותר זול מטיפול. וכנראה גם עובד טוב יותר. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
      "#telaviv",
      "#תלאביב",
-     "#streetball",
-     "#hoops"
+     "#basketball",
+     "#streetstyle"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky stands on an outdoor neighborhood basketball court in Tel Aviv during a late winter afternoon. She is leaning casually against the chain-link court fence, holding a classic orange basketball under one arm. She wears an oversized light gray hoodie, relaxed dark joggers, and clean white sneakers. Warm soft winter sunlight casts low long shadows on the worn concrete floor, captured in a photorealistic candid medium shot with natural phone photography feel. Outfit: Oversized light gray hoodie, dark relaxed track pants, white sneakers, delicate gold chain necklace, small silver hoop earrings. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor street basketball court in Tel Aviv at twilight, lit by warm overhead floodlights against a cool dark blue evening sky. Sky is standing near the net, leaning casually against the chain-link fence, holding a basketball on her hip. She is wearing an oversized dark grey sport hoodie, loose black joggers, and retro white sneakers. Shot on a 35mm film camera style, natural night street lighting with high contrast and slight warmth. Outfit: Oversized dark grey sport hoodie, loose dark joggers, retro white sneakers, thin delicate gold chain necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "My jump shot is purely theoretical, but at least the hoodie keeps me warm. Winter hoops hit different. 🏀\n\nהג'אמפ שוט שלי הוא בעיקר תיאורטי, אבל לפחות הקפוצ'ון מחמם. כדורסל בחורף זה אופי. 🏀\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #streetball #hoops",
+   "caption": "Shooting hoops at night is way cheaper than therapy. And honestly, much more effective. 🏀\n\nלזרוק לסל בלילה זה הרבה יותר זול מטיפול. וכנראה גם עובד טוב יותר. 🏀\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #basketball #streetstyle",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

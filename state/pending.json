@@ -1,28 +1,29 @@
 {
- "stamp": "2026-12-24_1729",
- "created_ts": 1798126205,
+ "stamp": "2026-12-24_2351",
+ "created_ts": 1798149153,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-24_1729_gen.jpg",
+   "image": "state/pending/2026-12-24_2351_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Sky standing on an outdoor basketball court in Tel Aviv at dusk under floodlights, holding a basketball.",
-    "outfit": "Oversized dark grey sport hoodie, loose dark joggers, retro white sneakers, thin delicate gold chain necklace.",
-    "image_scene_prompt": "An outdoor street basketball court in Tel Aviv at twilight, lit by warm overhead floodlights against a cool dark blue evening sky. Sky is standing near the net, leaning casually against the chain-link fence, holding a basketball on her hip. She is wearing an oversized dark grey sport hoodie, loose black joggers, and retro white sneakers. Shot on a 35mm film camera style, natural night street lighting with high contrast and slight warmth.",
-    "caption_en": "Shooting hoops at night is way cheaper than therapy. And honestly, much more effective. 🏀",
-    "caption_he": "לזרוק לסל בלילה זה הרבה יותר זול מטיפול. וכנראה גם עובד טוב יותר. 🏀",
+    "pillar": "fitness",
+    "scene": "Winter morning run on the Tel Aviv promenade overlooking the sea",
+    "outfit": "Gray oversized zip-up hoodie open over a black sports top, high-waisted black running leggings, white running sneakers",
+    "image_scene_prompt": "Leaning casually against the stone railing of the Tel Aviv beach promenade during a cool winter morning, taking a brief pause from a run. The background shows the quiet sea under overcast, soft morning light with gentle waves. Wearing an open gray oversized zip-up hoodie over a simple black sports bra, fitted black running leggings, and crisp white sneakers. Medium shot, candid phone camera style with natural lighting and soft warm contrast.",
+    "caption_en": "Running in a hoodie in December. Lasted about four minutes before remembering 15°C isn't actually the Arctic. 🏃‍♀️",
+    "caption_he": "רצתי עם קפוצ'ון של דצמבר. החזקתי בערך ארבע דקות עד שנזכרתי ש-15 מעלות בתל אביב זה לא באמת הקוטב הצפוני. 🌊",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
      "#telaviv",
      "#תלאביב",
-     "#basketball",
-     "#streetstyle"
+     "#winterrunning",
+     "#fitnesslife",
+     "#tomboy"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor street basketball court in Tel Aviv at twilight, lit by warm overhead floodlights against a cool dark blue evening sky. Sky is standing near the net, leaning casually against the chain-link fence, holding a basketball on her hip. She is wearing an oversized dark grey sport hoodie, loose black joggers, and retro white sneakers. Shot on a 35mm film camera style, natural night street lighting with high contrast and slight warmth. Outfit: Oversized dark grey sport hoodie, loose dark joggers, retro white sneakers, thin delicate gold chain necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Leaning casually against the stone railing of the Tel Aviv beach promenade during a cool winter morning, taking a brief pause from a run. The background shows the quiet sea under overcast, soft morning light with gentle waves. Wearing an open gray oversized zip-up hoodie over a simple black sports bra, fitted black running leggings, and crisp white sneakers. Medium shot, candid phone camera style with natural lighting and soft warm contrast. Outfit: Gray oversized zip-up hoodie open over a black sports top, high-waisted black running leggings, white running sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Shooting hoops at night is way cheaper than therapy. And honestly, much more effective. 🏀\n\nלזרוק לסל בלילה זה הרבה יותר זול מטיפול. וכנראה גם עובד טוב יותר. 🏀\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #basketball #streetstyle",
+   "caption": "Running in a hoodie in December. Lasted about four minutes before remembering 15°C isn't actually the Arctic. 🏃‍♀️\n\nרצתי עם קפוצ'ון של דצמבר. החזקתי בערך ארבע דקות עד שנזכרתי ש-15 מעלות בתל אביב זה לא באמת הקוטב הצפוני. 🌊\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #winterrunning #fitnesslife #tomboy",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

@@ -1,28 +1,29 @@
 {
- "stamp": "2026-12-25_1731",
- "created_ts": 1798212900,
+ "stamp": "2026-12-25_2351",
+ "created_ts": 1798235626,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-25_1731_gen.jpg",
+   "image": "state/pending/2026-12-25_2351_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Sky on a neighborhood basketball court in Tel Aviv during a cold evening shootaround",
-    "outfit": "Oversized light grey hoodie over a dark sports crop, loose dark track pants, white sneakers, thin gold chain",
-    "image_scene_prompt": "Sky standing on a urban public basketball court in Tel Aviv under the warm glow of dusk floodlights. She is holding a basketball casually against her hip with one hand, posing in a relaxed tomboy stance. She wears an oversized warm light grey hoodie, dark relaxed athletic pants, and crisp white sneakers. Medium shot, raw street photography style with realistic ambient night lighting and subtle film grain.",
-    "caption_en": "Winter in Tel Aviv means shooting hoops at dusk without melting. My jumper still needs work, but the vibe is 10/10. 🏀",
-    "caption_he": "חורף בתל אביב אומר לחטוף סלים בערב בלי להתאדות. הקליעה שלי עדיין דורשת עבודה, אבל האווירה 10 מתוך 10. 🏀",
+    "pillar": "fitness",
+    "scene": "Night run on the Tel Aviv promenade, catching the cool December breeze.",
+    "outfit": "Grey sports hoodie worn open over a black sports top, dark running tights, and running shoes, with hair tied back in a loose clip.",
+    "image_scene_prompt": "A medium shot of Sky running along the Tel Aviv boardwalk at night, the city lights reflecting off the dark sea in the background. Natural night lighting with a slightly grainy, authentic smartphone camera aesthetic, capturing motion and a cool winter evening atmosphere.",
+    "caption_en": "December running weather in Tel Aviv is basically cheating. Still earned that late-night pastry though. 🏃‍♀️",
+    "caption_he": "מזג אוויר לריצה בדצמבר בתל אביב זה פשוט רמאות. עדיין הרווחתי את המאפה של הלילה, כן? 🥐",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#streetbasketball",
+     "#fitness",
+     "#running",
+     "#workout",
      "#telaviv",
-     "#תלאביב",
-     "#sportyvibes"
+     "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky standing on a urban public basketball court in Tel Aviv under the warm glow of dusk floodlights. She is holding a basketball casually against her hip with one hand, posing in a relaxed tomboy stance. She wears an oversized warm light grey hoodie, dark relaxed athletic pants, and crisp white sneakers. Medium shot, raw street photography style with realistic ambient night lighting and subtle film grain. Outfit: Oversized light grey hoodie over a dark sports crop, loose dark track pants, white sneakers, thin gold chain. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A medium shot of Sky running along the Tel Aviv boardwalk at night, the city lights reflecting off the dark sea in the background. Natural night lighting with a slightly grainy, authentic smartphone camera aesthetic, capturing motion and a cool winter evening atmosphere. Outfit: Grey sports hoodie worn open over a black sports top, dark running tights, and running shoes, with hair tied back in a loose clip.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Winter in Tel Aviv means shooting hoops at dusk without melting. My jumper still needs work, but the vibe is 10/10. 🏀\n\nחורף בתל אביב אומר לחטוף סלים בערב בלי להתאדות. הקליעה שלי עדיין דורשת עבודה, אבל האווירה 10 מתוך 10. 🏀\n\n#AIgenerated #virtualinfluencer #streetbasketball #telaviv #תלאביב #sportyvibes",
+   "caption": "December running weather in Tel Aviv is basically cheating. Still earned that late-night pastry though. 🏃‍♀️\n\nמזג אוויר לריצה בדצמבר בתל אביב זה פשוט רמאות. עדיין הרווחתי את המאפה של הלילה, כן? 🥐\n\n#AIgenerated #virtualinfluencer #fitness #running #workout #telaviv #תלאביב",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

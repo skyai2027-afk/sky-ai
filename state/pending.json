@@ -1,30 +1,31 @@
 {
- "stamp": "2026-12-26_1644",
- "created_ts": 1798296420,
+ "stamp": "2026-12-26_2240",
+ "created_ts": 1798317949,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-26_1644_gen.jpg",
+   "image": "state/pending/2026-12-26_2240_gen.jpg",
    "post": {
     "pillar": "sports",
-    "scene": "Shooting hoops at an outdoor neighborhood basketball court in Tel Aviv in late afternoon winter light",
-    "outfit": "Oversized grey zip-up hoodie over a dark sports tank, black relaxed joggers, and white sneakers, with her delicate gold chain necklace visible",
-    "image_scene_prompt": "Sky standing on an outdoor concrete basketball court in Tel Aviv during a warm golden winter sunset. She is wearing an oversized grey zip-up hoodie over a simple dark crop sports top, black loose athletic joggers, and clean white sneakers. She holds a basketball casually against her hip with one arm, leaning slightly against the chain-link court fence in a relaxed posture. The late afternoon sun casts long soft shadows across the court, captured in a realistic candid medium shot with natural phone-camera texture.",
-    "caption_en": "Winter afternoon hoops. My jump shot is still a work in progress, but at least the cardio counts.",
-    "caption_he": "זריקות לסל באחר הצהריים של חורף. הקליעה שלי עדיין דורשת עבודה, אבל לפחות האירובי נחשב. 🏀",
+    "scene": "Shooting hoops late at night on a quiet neighborhood basketball court in Tel Aviv",
+    "outfit": "Oversized forest green hoodie, baggy heather grey sweatpants, white retro sneakers, and a backwards navy baseball cap",
+    "image_scene_prompt": "A candid full-body street photo on an outdoor asphalt basketball court at night, lit by tall court floodlights casting long soft shadows. She stands casually in the center key holding a textured orange basketball tucked against her hip, relaxed posture with hands partially tucked into hoodie pockets. The chain-link perimeter fence and muted warm lights from nearby residential apartment balconies create a soft urban backdrop. 35mm film aesthetic with subtle grain and natural contrast.",
+    "caption_en": "Midnight free throws to clear the head. Still waiting for my three-point shot to make mathematical sense. 🏀",
+    "caption_he": "קליעות עונשין בלילה כדי לנקות קצת את הראש. האחוזים שלי מהשלוש עדיין בגדר תעלומה מדעית. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
      "#basketball",
      "#streetball",
      "#telaviv",
-     "#תלאביב"
+     "#תלאביב",
+     "#nightvibes"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky standing on an outdoor concrete basketball court in Tel Aviv during a warm golden winter sunset. She is wearing an oversized grey zip-up hoodie over a simple dark crop sports top, black loose athletic joggers, and clean white sneakers. She holds a basketball casually against her hip with one arm, leaning slightly against the chain-link court fence in a relaxed posture. The late afternoon sun casts long soft shadows across the court, captured in a realistic candid medium shot with natural phone-camera texture. Outfit: Oversized grey zip-up hoodie over a dark sports tank, black relaxed joggers, and white sneakers, with her delicate gold chain necklace visible. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid full-body street photo on an outdoor asphalt basketball court at night, lit by tall court floodlights casting long soft shadows. She stands casually in the center key holding a textured orange basketball tucked against her hip, relaxed posture with hands partially tucked into hoodie pockets. The chain-link perimeter fence and muted warm lights from nearby residential apartment balconies create a soft urban backdrop. 35mm film aesthetic with subtle grain and natural contrast. Outfit: Oversized forest green hoodie, baggy heather grey sweatpants, white retro sneakers, and a backwards navy baseball cap. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Winter afternoon hoops. My jump shot is still a work in progress, but at least the cardio counts.\n\nזריקות לסל באחר הצהריים של חורף. הקליעה שלי עדיין דורשת עבודה, אבל לפחות האירובי נחשב. 🏀\n\n#AIgenerated #virtualinfluencer #basketball #streetball #telaviv #תלאביב",
-   "qc_ok": true,
-   "qc_note": "",
+   "caption": "Midnight free throws to clear the head. Still waiting for my three-point shot to make mathematical sense. 🏀\n\nקליעות עונשין בלילה כדי לנקות קצת את הראש. האחוזים שלי מהשלוש עדיין בגדר תעלומה מדעית. 🏀\n\n#AIgenerated #virtualinfluencer #basketball #streetball #telaviv #תלאביב #nightvibes",
+   "qc_ok": false,
+   "qc_note": "⚠️ לא עברה את בדיקת האיכות במלואה: Garbled text on basketball, Missing signature wide smile",
    "story_note": null
   }
  ],

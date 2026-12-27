@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-27_1708",
+ "created_ts": 1798384559,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-27_1708_gen.jpg",
+   "post": {
+    "pillar": "sports",
+    "scene": "shooting hoops at an outdoor neighborhood basketball court in Tel Aviv",
+    "outfit": "an oversized grey hoodie, dark baggy joggers, white sneakers, and a baseball cap worn backwards",
+    "image_scene_prompt": "An outdoor neighborhood basketball court in Tel Aviv during late afternoon golden hour. A 24-year-old woman is standing on the court holding a basketball casually, smiling slightly. The background shows urban Tel Aviv buildings and trees under warm sunlight. Natural phone camera shot style, slightly candid angle.",
+    "caption_en": "Practicing my three-pointers. Dani Avdija doesn't have to worry about his job just yet. 🏀",
+    "caption_he": "מתאמנת על זריקות משלוש. דני אבדיה יכול לישון בשקט בינתיים. 🏀",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#basketball",
+     "#sports",
+     "#telaviv",
+     "#תלאביב"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor neighborhood basketball court in Tel Aviv during late afternoon golden hour. A 24-year-old woman is standing on the court holding a basketball casually, smiling slightly. The background shows urban Tel Aviv buildings and trees under warm sunlight. Natural phone camera shot style, slightly candid angle. Outfit: an oversized grey hoodie, dark baggy joggers, white sneakers, and a baseball cap worn backwards. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Practicing my three-pointers. Dani Avdija doesn't have to worry about his job just yet. 🏀\n\nמתאמנת על זריקות משלוש. דני אבדיה יכול לישון בשקט בינתיים. 🏀\n\n#AIgenerated #virtualinfluencer #basketball #sports #telaviv #תלאביב",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

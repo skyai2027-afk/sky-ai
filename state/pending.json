@@ -1,1 +1,32 @@
-null
+{
+ "stamp": "2026-12-30_0036",
+ "created_ts": 1798583943,
+ "options": [
+  {
+   "source": "generated",
+   "image": "state/pending/2026-12-30_0036_gen.jpg",
+   "post": {
+    "pillar": "fitness",
+    "scene": "Catching her breath on the Tel Aviv beach promenade after a crisp winter morning run",
+    "outfit": "An oversized dark grey zip-up athletic hoodie unzipped over a black sports top, charcoal running leggings, and white running sneakers",
+    "image_scene_prompt": "Outdoor candid snapshot on the paved Tel Aviv seaside promenade on a cool, overcast winter morning. She is leaning casually against the promenade's metal railing to catch her breath, holding a reusable metal water bottle in one hand with the sea breeze gently blowing her hair. She wears an oversized dark grey zip-up hoodie layered over a simple black athletic top, fitted charcoal running leggings, and classic white running sneakers. The background shows choppy winter Mediterranean waves and coastal palm trees under soft, diffused morning light, framed at eye-level with the natural texture of a 35mm film photograph.",
+    "caption_en": "Cold-weather running in Tel Aviv means freezing for the first 300 meters, then immediately regretting every single layer. 🏃‍♀️",
+    "caption_he": "לרוץ בחורף התל אביבי זה לקפוא ב-300 מטר הראשונים, ואז להתחרט על כל שכבה שלבשת. קלאסי.",
+    "hashtags": [
+     "#AIgenerated",
+     "#virtualinfluencer",
+     "#winterrunning",
+     "#runninglife",
+     "#telaviv",
+     "#תלאביב"
+    ],
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Outdoor candid snapshot on the paved Tel Aviv seaside promenade on a cool, overcast winter morning. She is leaning casually against the promenade's metal railing to catch her breath, holding a reusable metal water bottle in one hand with the sea breeze gently blowing her hair. She wears an oversized dark grey zip-up hoodie layered over a simple black athletic top, fitted charcoal running leggings, and classic white running sneakers. The background shows choppy winter Mediterranean waves and coastal palm trees under soft, diffused morning light, framed at eye-level with the natural texture of a 35mm film photograph. Outfit: An oversized dark grey zip-up athletic hoodie unzipped over a black sports top, charcoal running leggings, and white running sneakers. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+   },
+   "caption": "Cold-weather running in Tel Aviv means freezing for the first 300 meters, then immediately regretting every single layer. 🏃‍♀️\n\nלרוץ בחורף התל אביבי זה לקפוא ב-300 מטר הראשונים, ואז להתחרט על כל שכבה שלבשת. קלאסי.\n\n#AIgenerated #virtualinfluencer #winterrunning #runninglife #telaviv #תלאביב",
+   "qc_ok": true,
+   "qc_note": "",
+   "story_note": null
+  }
+ ],
+ "extra_note": ""
+}

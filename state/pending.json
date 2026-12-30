@@ -1,30 +1,31 @@
 {
- "stamp": "2026-12-30_1751",
- "created_ts": 1798646018,
+ "stamp": "2026-12-31_0041",
+ "created_ts": 1798670699,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-30_1751_gen.jpg",
+   "image": "state/pending/2026-12-31_0041_gen.jpg",
    "post": {
     "pillar": "fitness",
-    "scene": "running along the Tel Aviv promenade at sunset during late December",
-    "outfit": "light grey zip-up hoodie open over a dark sports bra, black running shorts, white running shoes",
-    "image_scene_prompt": "Sky is running along the Tel Aviv boardwalk during late December, with the Mediterranean Sea and a soft winter sunset in the background. She is captured in a candid mid-stride motion, wearing a light grey zip-up hoodie open over a sports bra and black running shorts. Natural golden hour lighting, slight grain, authentic smartphone photography style.",
-    "caption_en": "Winter running in Tel Aviv. Mostly so I can eat half a tray of lasagna later. 🏃‍♀️",
-    "caption_he": "ריצת חורף בתל אביב. בעיקר כדי שאוכל לאכול חצי מגש לזניה אחר כך. 🏃‍♀️",
+    "scene": "A winter morning run along the Tel Aviv seaside boardwalk on the last day of the year",
+    "outfit": "An oversized dark grey zip-up hoodie worn open over a plain black sports top, black performance leggings, white running sneakers, with a thin gold chain necklace.",
+    "image_scene_prompt": "A candid eye-level shot on the wooden boardwalk of the Tel Aviv promenade. Sky is standing near the ocean railing taking a breather after a jog, leaning back slightly with a relaxed smile toward the camera. The background shows a choppy Mediterranean sea under a cool, cloudy winter morning sky. She wears a cozy open dark zip-up hoodie over a simple black sports crop top, black athletic leggings, and white running shoes. Soft cool natural daylight, realistic mobile photography style.",
+    "caption_en": "Last run of 2026. Mostly running away from all the New Year's resolution pressure. 🏃‍♀️",
+    "caption_he": "ריצה אחרונה ל-2026. בעיקר בורחת מכל השיחות על ה'החלטות לשנה החדשה'. 🏃‍♀️",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#fitness",
-     "#running",
-     "#telaviv",
-     "#תלאביב"
+     "#TelAviv",
+     "#תלאביב",
+     "#WinterFitness",
+     "#Tayelet",
+     "#RunTLV"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is running along the Tel Aviv boardwalk during late December, with the Mediterranean Sea and a soft winter sunset in the background. She is captured in a candid mid-stride motion, wearing a light grey zip-up hoodie open over a sports bra and black running shorts. Natural golden hour lighting, slight grain, authentic smartphone photography style. Outfit: light grey zip-up hoodie open over a dark sports bra, black running shorts, white running shoes. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid eye-level shot on the wooden boardwalk of the Tel Aviv promenade. Sky is standing near the ocean railing taking a breather after a jog, leaning back slightly with a relaxed smile toward the camera. The background shows a choppy Mediterranean sea under a cool, cloudy winter morning sky. She wears a cozy open dark zip-up hoodie over a simple black sports crop top, black athletic leggings, and white running shoes. Soft cool natural daylight, realistic mobile photography style. Outfit: An oversized dark grey zip-up hoodie worn open over a plain black sports top, black performance leggings, white running sneakers, with a thin gold chain necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Winter running in Tel Aviv. Mostly so I can eat half a tray of lasagna later. 🏃‍♀️\n\nריצת חורף בתל אביב. בעיקר כדי שאוכל לאכול חצי מגש לזניה אחר כך. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #fitness #running #telaviv #תלאביב",
-   "qc_ok": true,
-   "qc_note": "",
+   "caption": "Last run of 2026. Mostly running away from all the New Year's resolution pressure. 🏃‍♀️\n\nריצה אחרונה ל-2026. בעיקר בורחת מכל השיחות על ה'החלטות לשנה החדשה'. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #TelAviv #תלאביב #WinterFitness #Tayelet #RunTLV",
+   "qc_ok": false,
+   "qc_note": "⚠️ לא עברה את בדיקת האיכות במלואה: Face is too distant to clearly verify freckles and eye color",
    "story_note": null
   }
  ],

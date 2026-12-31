@@ -1,28 +1,29 @@
 {
- "stamp": "2026-12-31_1803",
- "created_ts": 1798733066,
+ "stamp": "2027-01-01_0029",
+ "created_ts": 1798756463,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-31_1803_gen.jpg",
+   "image": "state/pending/2027-01-01_0029_gen.jpg",
    "post": {
     "pillar": "sports",
-    "scene": "Shooting hoops on a neighborhood basketball court under floodlights on a winter evening",
-    "outfit": "Oversized dark navy hoodie, grey athletic sweatpants, white sneakers, delicate gold necklace",
-    "image_scene_prompt": "Sky standing on an outdoor urban basketball court under warm evening floodlights. She is leaning back slightly, casually holding a basketball against her hip with one hand while looking towards the camera. She wears an oversized dark navy hoodie, comfy grey sweatpants, and worn-in white sneakers. The background shows the court fence and soft blurred city lights under the dark winter sky. Shot from a medium wide angle with natural lighting and slight photo grain.",
-    "caption_en": "Shooting hoops at 6 PM in December mostly to stay warm. My jumper is questionable, but the effort is real. 🏀",
-    "caption_he": "קועסת לסל בשש בערב בדצמבר בעיקר כדי לא לקפוא. הזריקה שלי עדיין מביכה, אבל התקווה חיה. 🏀",
+    "scene": "Sky taking a breather at an outdoor basketball court in Tel Aviv on a crisp January morning",
+    "outfit": "Oversized dark grey hoodie, relaxed fit black sweatpants, white retro sneakers, backward black baseball cap, delicate gold chain necklace",
+    "image_scene_prompt": "An outdoor urban basketball court in Tel Aviv on a clear, cool winter morning. Soft golden daylight illuminates the worn asphalt court with palm trees slightly blurred in the background. Sky stands near the basketball hoop, resting a basketball under one arm and leaning casually against the post. She wears an oversized dark grey hoodie, black sweatpants, white retro sneakers, and a backward black cap, with her thin gold chain peeking out. Candid eye-level shot with a 35mm film aesthetic and warm natural tones.",
+    "caption_en": "Starting 2027 the only way I know how: missing 80% of my three-pointers in crisp January air. At least the coffee afterwards is guaranteed. 🏀",
+    "caption_he": "פתחתי את 2027 בדרך היחידה שאני מכירה: להחטיא 80% מהשלשות באוויר הקר של ינואר. לפחות הקפה של אחרי בטוח. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
      "#streetball",
-     "#basketball",
      "#telaviv",
-     "#תלאביב"
+     "#תלאביב",
+     "#basketball",
+     "#wintervibes"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky standing on an outdoor urban basketball court under warm evening floodlights. She is leaning back slightly, casually holding a basketball against her hip with one hand while looking towards the camera. She wears an oversized dark navy hoodie, comfy grey sweatpants, and worn-in white sneakers. The background shows the court fence and soft blurred city lights under the dark winter sky. Shot from a medium wide angle with natural lighting and slight photo grain. Outfit: Oversized dark navy hoodie, grey athletic sweatpants, white sneakers, delicate gold necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. An outdoor urban basketball court in Tel Aviv on a clear, cool winter morning. Soft golden daylight illuminates the worn asphalt court with palm trees slightly blurred in the background. Sky stands near the basketball hoop, resting a basketball under one arm and leaning casually against the post. She wears an oversized dark grey hoodie, black sweatpants, white retro sneakers, and a backward black cap, with her thin gold chain peeking out. Candid eye-level shot with a 35mm film aesthetic and warm natural tones. Outfit: Oversized dark grey hoodie, relaxed fit black sweatpants, white retro sneakers, backward black baseball cap, delicate gold chain necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Shooting hoops at 6 PM in December mostly to stay warm. My jumper is questionable, but the effort is real. 🏀\n\nקועסת לסל בשש בערב בדצמבר בעיקר כדי לא לקפוא. הזריקה שלי עדיין מביכה, אבל התקווה חיה. 🏀\n\n#AIgenerated #virtualinfluencer #streetball #basketball #telaviv #תלאביב",
+   "caption": "Starting 2027 the only way I know how: missing 80% of my three-pointers in crisp January air. At least the coffee afterwards is guaranteed. 🏀\n\nפתחתי את 2027 בדרך היחידה שאני מכירה: להחטיא 80% מהשלשות באוויר הקר של ינואר. לפחות הקפה של אחרי בטוח. 🏀\n\n#AIgenerated #virtualinfluencer #streetball #telaviv #תלאביב #basketball #wintervibes",
    "qc_ok": true,
    "qc_note": "",
    "story_note": null

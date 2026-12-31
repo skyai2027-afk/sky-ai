@@ -1,31 +1,30 @@
 {
- "stamp": "2026-12-31_0041",
- "created_ts": 1798670699,
+ "stamp": "2026-12-31_1803",
+ "created_ts": 1798733066,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2026-12-31_0041_gen.jpg",
+   "image": "state/pending/2026-12-31_1803_gen.jpg",
    "post": {
-    "pillar": "fitness",
-    "scene": "A winter morning run along the Tel Aviv seaside boardwalk on the last day of the year",
-    "outfit": "An oversized dark grey zip-up hoodie worn open over a plain black sports top, black performance leggings, white running sneakers, with a thin gold chain necklace.",
-    "image_scene_prompt": "A candid eye-level shot on the wooden boardwalk of the Tel Aviv promenade. Sky is standing near the ocean railing taking a breather after a jog, leaning back slightly with a relaxed smile toward the camera. The background shows a choppy Mediterranean sea under a cool, cloudy winter morning sky. She wears a cozy open dark zip-up hoodie over a simple black sports crop top, black athletic leggings, and white running shoes. Soft cool natural daylight, realistic mobile photography style.",
-    "caption_en": "Last run of 2026. Mostly running away from all the New Year's resolution pressure. 🏃‍♀️",
-    "caption_he": "ריצה אחרונה ל-2026. בעיקר בורחת מכל השיחות על ה'החלטות לשנה החדשה'. 🏃‍♀️",
+    "pillar": "sports",
+    "scene": "Shooting hoops on a neighborhood basketball court under floodlights on a winter evening",
+    "outfit": "Oversized dark navy hoodie, grey athletic sweatpants, white sneakers, delicate gold necklace",
+    "image_scene_prompt": "Sky standing on an outdoor urban basketball court under warm evening floodlights. She is leaning back slightly, casually holding a basketball against her hip with one hand while looking towards the camera. She wears an oversized dark navy hoodie, comfy grey sweatpants, and worn-in white sneakers. The background shows the court fence and soft blurred city lights under the dark winter sky. Shot from a medium wide angle with natural lighting and slight photo grain.",
+    "caption_en": "Shooting hoops at 6 PM in December mostly to stay warm. My jumper is questionable, but the effort is real. 🏀",
+    "caption_he": "קועסת לסל בשש בערב בדצמבר בעיקר כדי לא לקפוא. הזריקה שלי עדיין מביכה, אבל התקווה חיה. 🏀",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#TelAviv",
-     "#תלאביב",
-     "#WinterFitness",
-     "#Tayelet",
-     "#RunTLV"
+     "#streetball",
+     "#basketball",
+     "#telaviv",
+     "#תלאביב"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid eye-level shot on the wooden boardwalk of the Tel Aviv promenade. Sky is standing near the ocean railing taking a breather after a jog, leaning back slightly with a relaxed smile toward the camera. The background shows a choppy Mediterranean sea under a cool, cloudy winter morning sky. She wears a cozy open dark zip-up hoodie over a simple black sports crop top, black athletic leggings, and white running shoes. Soft cool natural daylight, realistic mobile photography style. Outfit: An oversized dark grey zip-up hoodie worn open over a plain black sports top, black performance leggings, white running sneakers, with a thin gold chain necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky standing on an outdoor urban basketball court under warm evening floodlights. She is leaning back slightly, casually holding a basketball against her hip with one hand while looking towards the camera. She wears an oversized dark navy hoodie, comfy grey sweatpants, and worn-in white sneakers. The background shows the court fence and soft blurred city lights under the dark winter sky. Shot from a medium wide angle with natural lighting and slight photo grain. Outfit: Oversized dark navy hoodie, grey athletic sweatpants, white sneakers, delicate gold necklace. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Last run of 2026. Mostly running away from all the New Year's resolution pressure. 🏃‍♀️\n\nריצה אחרונה ל-2026. בעיקר בורחת מכל השיחות על ה'החלטות לשנה החדשה'. 🏃‍♀️\n\n#AIgenerated #virtualinfluencer #TelAviv #תלאביב #WinterFitness #Tayelet #RunTLV",
-   "qc_ok": false,
-   "qc_note": "⚠️ לא עברה את בדיקת האיכות במלואה: Face is too distant to clearly verify freckles and eye color",
+   "caption": "Shooting hoops at 6 PM in December mostly to stay warm. My jumper is questionable, but the effort is real. 🏀\n\nקועסת לסל בשש בערב בדצמבר בעיקר כדי לא לקפוא. הזריקה שלי עדיין מביכה, אבל התקווה חיה. 🏀\n\n#AIgenerated #virtualinfluencer #streetball #basketball #telaviv #תלאביב",
+   "qc_ok": true,
+   "qc_note": "",
    "story_note": null
   }
  ],

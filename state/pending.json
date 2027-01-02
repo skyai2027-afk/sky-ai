@@ -1,30 +1,31 @@
 {
- "stamp": "2027-01-02_0035",
- "created_ts": 1798843097,
+ "stamp": "2027-01-02_1709",
+ "created_ts": 1798902786,
  "options": [
   {
    "source": "generated",
-   "image": "state/pending/2027-01-02_0035_gen.jpg",
+   "image": "state/pending/2027-01-02_1709_gen.jpg",
    "post": {
-    "pillar": "sports",
-    "scene": "Sky shooting hoops at a neighborhood outdoor basketball court in Tel Aviv on a sunny January afternoon",
-    "outfit": "An oversized vintage gray hoodie, black bike shorts, and well-worn white sneakers, hair tied up in a loose clip",
-    "image_scene_prompt": "Sky is standing on a weathered outdoor asphalt basketball court in Tel Aviv, holding a basketball near her hip, looking slightly off-camera with a relaxed smile. Bright, low-angle winter afternoon sunlight casts long shadows on the court, creating a warm, casual street-level atmosphere. The background shows a typical urban fence and distant city buildings under a clear blue sky. Photorealistic, shot on a phone camera.",
-    "caption_en": "Practiced my jump shot for an hour. Mostly just chased the ball into the street. 🏀",
-    "caption_he": "התאמَنתי על זריקות לסל במשך שעה. בעיקר רדפתי אחרי הכדור לכביש. 🏀",
+    "pillar": "fitness",
+    "scene": "Sky resting on a wooden bench after a sunset run along the Tel Aviv promenade in cool winter weather.",
+    "outfit": "An open oversized athletic hoodie in dark gray over a simple black sports top, black running tights, white running sneakers, and her signature thin gold chain necklace.",
+    "image_scene_prompt": "A candid outdoor photo at dusk along the Tel Aviv beach promenade. Sky is seated casually on a rustic wooden bench, leaning back with one foot resting on the bench frame. In the background, the cool pink and orange tones of a January winter sunset glow over the Mediterranean ocean. The scene is lit by natural ambient sunset light with warm coastal tones and subtle film grain texture. Shot from a slightly low angle on a 35mm lens.",
+    "caption_en": "January sunsets in Tel Aviv are the only reason I agree to run 7km in 15 degrees. Now back to normal life and carbohydrates. 🌅",
+    "caption_he": "שקיעות של ינואר בתל אביב הן הסיבה היחידה שאני מסכימה לרוץ 7 ק״מ ב-15 מעלות. עכשיו חזרה לחיים האמיתיים ולפחמימות. 🌅",
     "hashtags": [
      "#AIgenerated",
      "#virtualinfluencer",
-     "#basketball",
-     "#streetball",
      "#telaviv",
-     "#תלאביב"
+     "#תלאביב",
+     "#fitness",
+     "#winterrun",
+     "#tayelet"
     ],
-    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. Sky is standing on a weathered outdoor asphalt basketball court in Tel Aviv, holding a basketball near her hip, looking slightly off-camera with a relaxed smile. Bright, low-angle winter afternoon sunlight casts long shadows on the court, creating a warm, casual street-level atmosphere. The background shows a typical urban fence and distant city buildings under a clear blue sky. Photorealistic, shot on a phone camera. Outfit: An oversized vintage gray hoodie, black bike shorts, and well-worn white sneakers, hair tied up in a loose clip. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
+    "image_prompt": "Sky, the same young woman as in the reference images: 24 years old, shoulder-length light honey-brown wavy hair (uniform color), light green eyes, straight dark natural eyebrows, soft rounded face, warm wide smile, many light freckles across nose, cheeks and forehead, warm Mediterranean skin, minimal makeup, small silver hoop earrings, thin delicate gold chain necklace. A candid outdoor photo at dusk along the Tel Aviv beach promenade. Sky is seated casually on a rustic wooden bench, leaning back with one foot resting on the bench frame. In the background, the cool pink and orange tones of a January winter sunset glow over the Mediterranean ocean. The scene is lit by natural ambient sunset light with warm coastal tones and subtle film grain texture. Shot from a slightly low angle on a 35mm lens. Outfit: An open oversized athletic hoodie in dark gray over a simple black sports top, black running tights, white running sneakers, and her signature thin gold chain necklace.. Photorealistic candid photo that looks like a real phone or film photo, natural light, realistic skin texture, her face clearly visible and in focus (medium shot or closer). Clothing has no logos, no brand marks and no readable text. No real famous people. No official team crests."
    },
-   "caption": "Practiced my jump shot for an hour. Mostly just chased the ball into the street. 🏀\n\nהתאמَنתי על זריקות לסל במשך שעה. בעיקר רדפתי אחרי הכדור לכביש. 🏀\n\n#AIgenerated #virtualinfluencer #basketball #streetball #telaviv #תלאביב",
-   "qc_ok": false,
-   "qc_note": "⚠️ לא עברה את בדיקת האיכות במלואה: Face too small to verify freckles clearly, Expression lacks warm wide smile",
+   "caption": "January sunsets in Tel Aviv are the only reason I agree to run 7km in 15 degrees. Now back to normal life and carbohydrates. 🌅\n\nשקיעות של ינואר בתל אביב הן הסיבה היחידה שאני מסכימה לרוץ 7 ק״מ ב-15 מעלות. עכשיו חזרה לחיים האמיתיים ולפחמימות. 🌅\n\n#AIgenerated #virtualinfluencer #telaviv #תלאביב #fitness #winterrun #tayelet",
+   "qc_ok": true,
+   "qc_note": "",
    "story_note": null
   }
  ],
